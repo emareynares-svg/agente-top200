@@ -1,8 +1,8 @@
 {
  "historial": {
   "NEM": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
@@ -31,51 +31,51 @@
    "zona_compra": false
   },
   "APP": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "PBR": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "SNDK": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "NVDA": {
-   "veces": 3,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 4,
+   "ultima": "2026-11-29",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "TSM": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "NVO": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "MU": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "STX": {
-   "veces": 3,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 4,
+   "ultima": "2026-11-29",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "COF": {
@@ -103,15 +103,15 @@
    "zona_compra": false
   },
   "BKNG": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-11-29",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "NFLX": {
-   "veces": 2,
-   "ultima": "2026-11-22",
-   "etiqueta": "Sobrevendida en tendencia bajista: cautela",
+   "veces": 3,
+   "ultima": "2026-11-29",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "LRCX": {
@@ -121,56 +121,56 @@
    "zona_compra": false
   },
   "BMY": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
   "GILD": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
   "TTE": {
-   "veces": 1,
-   "ultima": "2026-11-15",
-   "etiqueta": "Tendencia sana",
+   "veces": 2,
+   "ultima": "2026-11-29",
+   "etiqueta": "Neutral",
    "zona_compra": false
   },
   "BBVA": {
-   "veces": 1,
-   "ultima": "2026-11-15",
-   "etiqueta": "Tendencia sana",
-   "zona_compra": false
+   "veces": 2,
+   "ultima": "2026-11-29",
+   "etiqueta": "Zona de compra (retroceso en tendencia alcista)",
+   "zona_compra": true
   },
   "SNY": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Sobrecomprada: esperar",
    "zona_compra": false
   },
   "BHP": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "SCHW": {
-   "veces": 1,
-   "ultima": "2026-11-15",
-   "etiqueta": "Neutral",
+   "veces": 2,
+   "ultima": "2026-11-29",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "AVGO": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "T": {
-   "veces": 1,
-   "ultima": "2026-11-15",
+   "veces": 2,
+   "ultima": "2026-11-29",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   }
@@ -249,6 +249,31 @@
     "BKNG",
     "NVO",
     "LRCX"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "tickers": [
+    "GILD",
+    "SNY",
+    "BMY",
+    "BBVA",
+    "NVO",
+    "T",
+    "SCHW",
+    "TTE",
+    "SNDK",
+    "PBR",
+    "APP",
+    "BHP",
+    "MU",
+    "TSM",
+    "NEM",
+    "NFLX",
+    "STX",
+    "AVGO",
+    "BKNG",
+    "NVDA"
    ]
   }
  ]
