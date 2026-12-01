@@ -75,11 +75,42 @@ jobs:
       # Publica el dashboard directamente desde este workflow (Settings → Pages → Source: GitHub Actions)
       - name: Preparar dashboard
         if: always()
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: docs
 
+      # Bug conocido de GitHub (actions/deploy-pages#451): a veces la publicación no "ve" el paquete
+      # recién subido. Se reintenta SOLO la publicación (no la subida) con esperas crecientes.
       - name: Publicar dashboard
         id: publicar
         if: always()
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Esperar (1)
+        if: always() && steps.publicar.outcome == 'failure'
+        run: sleep 10
+
+      - name: Publicar dashboard (reintento 1)
+        id: publicar2
+        if: always() && steps.publicar.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Esperar (2)
+        if: always() && steps.publicar2.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publicar dashboard (reintento 2)
+        id: publicar3
+        if: always() && steps.publicar2.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Esperar (3)
+        if: always() && steps.publicar3.outcome == 'failure'
+        run: sleep 90
+
+      - name: Publicar dashboard (reintento 3)
+        if: always() && steps.publicar3.outcome == 'failure'
+        uses: actions/deploy-pages@v5
