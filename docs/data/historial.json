@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T14:02:06+00:00",
+ "actualizado": "2026-12-01T14:15:44+00:00",
  "referencia": "VOO",
  "dias_minimos": 7,
  "fechas": [
@@ -22,9 +22,9 @@
    {
     "grupo": "Seguir de cerca",
     "n": 45,
-    "rend_prom": -0.033202,
+    "rend_prom": -0.032842,
     "ref_prom": -0.024162,
-    "exceso_prom": -0.00904,
+    "exceso_prom": -0.008679,
     "le_gano_pct": 0.422222
    }
   ],
@@ -852,10 +852,10 @@
    "valuacion": "Cara",
    "resumen": "Rolls-Royce diseña y mantiene sistemas de potencia críticos: motores para aviación civil (con negocio de posventa/servicios), defensa (incluidos reactores nucleares de submarinos) y Power Systems. Aparece en el screener por sus retornos sobre capital extraordinarios, caja neta y FCF consistente, aunque con valuación exigente.",
    "precio_eval": 1330.800049,
-   "precio_actual": 1332.603394,
-   "rend": 0.001355,
+   "precio_actual": 1336.0,
+   "rend": 0.003907,
    "rend_ref": -0.024162,
-   "exceso": 0.025517,
+   "exceso": 0.02807,
    "dias": 21
   },
   {
@@ -1236,10 +1236,10 @@
    "valuacion": "Razonable",
    "resumen": "Schneider Electric es un líder europeo en gestión de energía y automatización industrial (baja y media tensión, UPS, refrigeración para data centers, software de edificios y fábricas). Aparece en el screener por la combinación de FCF positivo todos los años, ROIC razonable y un puntaje de valor alto frente a su historia, con el precio unos 25% por debajo del máximo de 52 semanas.",
    "precio_eval": 235.350006,
-   "precio_actual": 227.850006,
-   "rend": -0.031867,
+   "precio_actual": 227.800003,
+   "rend": -0.03208,
    "rend_ref": -0.024162,
-   "exceso": -0.007705,
+   "exceso": -0.007917,
    "dias": 21
   },
   {
@@ -1308,10 +1308,10 @@
    "valuacion": "Razonable",
    "resumen": "LVMH es el mayor conglomerado de lujo del mundo (moda y cuero, vinos y espirits, perfumería, relojería y joyería, retail selectivo). Aparece en el screener porque combina márgenes brutos y operativos altos con una valuación que, tras caer cerca de 39% desde su máximo de 52 semanas, se ubica en múltiplos poco habituales para este negocio.",
    "precio_eval": 395.427032,
-   "precio_actual": 392.850006,
-   "rend": -0.006517,
+   "precio_actual": 393.799988,
+   "rend": -0.004115,
    "rend_ref": -0.024162,
-   "exceso": 0.017645,
+   "exceso": 0.020048,
    "dias": 21
   },
   {
@@ -1356,10 +1356,10 @@
    "valuacion": "Cara",
    "resumen": "Safran es un proveedor francés de motores (junto a GE, a través de CFM International), equipamiento y defensa para la aviación, con un negocio de posventa muy rentable. Aparece en el screener por su ROIC alto (~38%), caja neta y FCF positivo todos los años, aunque su score de valor es flojo.",
    "precio_eval": 312.700012,
-   "precio_actual": 299.700012,
-   "rend": -0.041573,
+   "precio_actual": 300.100006,
+   "rend": -0.040294,
    "rend_ref": -0.024162,
-   "exceso": -0.017411,
+   "exceso": -0.016132,
    "dias": 21
   },
   {
@@ -1548,10 +1548,10 @@
    "valuacion": "Cara",
    "resumen": "Hermès es la casa de lujo francesa de cuero (Birkin/Kelly), prêt-à-porter, seda, perfumes y relojes, con márgenes y retornos excepcionales. Aparece en el screener por su calidad (ROIC ~24%, margen operativo ~42%, caja neta, FCF consistente), no por valuación.",
    "precio_eval": 1345.5,
-   "precio_actual": 1251.0,
-   "rend": -0.070234,
+   "precio_actual": 1256.0,
+   "rend": -0.066518,
    "rend_ref": -0.024162,
-   "exceso": -0.046072,
+   "exceso": -0.042356,
    "dias": 21
   },
   {
@@ -1596,10 +1596,10 @@
    "valuacion": "Razonable",
    "resumen": "UniCredit es un banco comercial paneuropeo (Italia, Alemania, Europa Central y del Este) con banca minorista, privada, corporativa y de inversión. Aparece en el screener por rentabilidad alta para un banco (ROE ~16%) combinada con múltiplos bajos (P/E forward ~9,6x, PEG 0,8).",
    "precio_eval": 80.344406,
-   "precio_actual": 76.589996,
-   "rend": -0.046729,
+   "precio_actual": 77.18,
+   "rend": -0.039386,
    "rend_ref": -0.024162,
-   "exceso": -0.022567,
+   "exceso": -0.015223,
    "dias": 21
   },
   {
@@ -1620,10 +1620,10 @@
    "valuacion": "Cara",
    "resumen": "ABB es un conglomerado suizo de electrificación, motores y automatización industrial, con presencia global en utilities, industria e infraestructura. Aparece en el screener por su combinación de ROIC cercano al 19%, márgenes sólidos, FCF consistente y deuda casi nula.",
    "precio_eval": 68.980003,
-   "precio_actual": 68.760002,
-   "rend": -0.003189,
+   "precio_actual": 68.699997,
+   "rend": -0.004059,
    "rend_ref": -0.024162,
-   "exceso": 0.020973,
+   "exceso": 0.020103,
    "dias": 21
   },
   {
@@ -2027,8 +2027,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Cara",
    "resumen": "Rolls-Royce diseña y mantiene motores y sistemas de potencia críticos en tres segmentos: Aeroespacial Civil (motores de fuselaje ancho y servicios posventa), Defensa (motores militares, navales y plantas nucleares para submarinos) y Power Systems. Aparece en el screener por métricas de rentabilidad muy altas (ROIC y ROE sobre 100%), caja neta y flujo de caja libre consistente.",
-   "precio_eval": 1332.603394,
-   "precio_actual": 1332.603394,
+   "precio_eval": 1336.0,
+   "precio_actual": 1336.0,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2171,8 +2171,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Razonable",
    "resumen": "Investor AB es la holding de la familia Wallenberg: tiene participaciones de control o influyentes en compañías industriales y de salud suecas de primer nivel (según la descripción, también opera como private equity). Aparece en el screener por su ROIC/ROE de ~21%, márgenes altísimos (típicos de una holding que contabiliza ganancias de inversión) y un P/E trailing de ~5.9x.",
-   "precio_eval": 416.450012,
-   "precio_actual": 416.450012,
+   "precio_eval": 416.149994,
+   "precio_actual": 416.149994,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2339,8 +2339,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Cara",
    "resumen": "Safran es un proveedor francés de motores (junto a GE, vía CFM), equipamiento, interiores y defensa para aviación comercial y militar. Aparece en el screener por su ROIC muy alto (~38%), caja neta, FCF positivo de forma consistente y un score de calidad sólido, aunque con valor apenas intermedio.",
-   "precio_eval": 299.700012,
-   "precio_actual": 299.700012,
+   "precio_eval": 300.100006,
+   "precio_actual": 300.100006,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2363,8 +2363,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Barata",
    "resumen": "UniCredit es un banco comercial paneuropeo (Italia, Alemania, Europa Central y del Este) con banca minorista, privada y corporativa. Aparece en el screener por su combinación de múltiplos bajos (P/E forward ~8,7x) y rentabilidad alta (ROE ~16%), con score de valor muy fuerte y calidad media.",
-   "precio_eval": 76.589996,
-   "precio_actual": 76.589996,
+   "precio_eval": 77.18,
+   "precio_actual": 77.18,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2387,8 +2387,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Cara",
    "resumen": "Hermès es la casa francesa de lujo ultra-premium (cuero, prêt-à-porter, seda, perfumería, relojes), con un modelo de escasez controlada y fuerte poder de fijación de precios. Aparece en el screener por su calidad excepcional (ROIC 24%, margen operativo 42%, caja neta, FCF positivo todos los años), aunque su score de valor es flojo (44/100).",
-   "precio_eval": 1251.0,
-   "precio_actual": 1251.0,
+   "precio_eval": 1256.0,
+   "precio_actual": 1256.0,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2747,8 +2747,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Cara",
    "resumen": "Schneider Electric es una multinacional francesa de gestión de energía y automatización industrial (baja y media tensión, UPS, refrigeración de data centers, software de gestión de edificios). Aparece en el screener por su combinación de márgenes sólidos, FCF consistente y una valuación que el score considera razonable (valor 68 vs calidad 51).",
-   "precio_eval": 227.850006,
-   "precio_actual": 227.850006,
+   "precio_eval": 227.800003,
+   "precio_actual": 227.800003,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2819,8 +2819,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Barata",
    "resumen": "Deutsche Telekom es el mayor operador de telecomunicaciones de Europa, con red fija y móvil en Alemania y Europa y, vía T-Mobile US, una fuerte presencia en Estados Unidos. Aparece en el screener por un puntaje de valor muy alto (múltiplos bajos, FCF yield elevado) con calidad operativa aceptable y flujo de caja consistente.",
-   "precio_eval": 27.299999,
-   "precio_actual": 27.299999,
+   "precio_eval": 27.25,
+   "precio_actual": 27.25,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -2939,8 +2939,8 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Cara",
    "resumen": "Inditex es el mayor retailer de indumentaria del mundo (Zara, Pull&Bear, Massimo Dutti, Bershka, entre otras), con integración de diseño, logística y distribución. Aparece en el screener por su calidad excepcional (ROIC ~32%, margen operativo ~20%, caja neta, FCF positivo y consistente), no por precio: el componente de valor es mediocre.",
-   "precio_eval": 57.139999,
-   "precio_actual": 57.139999,
+   "precio_eval": 57.32,
+   "precio_actual": 57.32,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -4929,7 +4929,7 @@
     69.96,
     65.34,
     65.74,
-    68.76
+    68.7
    ]
   },
   "AMAT": {
@@ -5121,7 +5121,7 @@
     26.6,
     26.34,
     27.32,
-    27.3
+    27.25
    ]
   },
   "ENR.F": {
@@ -5217,7 +5217,7 @@
     436.25,
     408.25,
     422.0,
-    416.45
+    416.15
    ]
   },
   "ITX.MC": {
@@ -5233,7 +5233,7 @@
     59.64,
     57.78,
     58.64,
-    57.14
+    57.32
    ]
   },
   "LRCX": {
@@ -5265,7 +5265,7 @@
     397.84,
     376.64,
     395.38,
-    392.85
+    393.8
    ]
   },
   "META": {
@@ -5505,7 +5505,7 @@
     1341.5,
     1225.5,
     1283.5,
-    1251.0
+    1256.0
    ]
   },
   "RR.L": {
@@ -5521,7 +5521,7 @@
     1350.6,
     1272.6,
     1310.0,
-    1332.6
+    1336.0
    ]
   },
   "SAF.PA": {
@@ -5537,7 +5537,7 @@
     306.6,
     292.7,
     305.1,
-    299.7
+    300.1
    ]
   },
   "SCCO": {
@@ -5629,7 +5629,7 @@
     243.45,
     226.55,
     220.2,
-    227.85
+    227.8
    ]
   },
   "T": {
@@ -5654,7 +5654,7 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-11-30"
+    "2026-12-01"
    ],
    "close": [
     53.66,
@@ -5709,7 +5709,7 @@
     80.47,
     75.28,
     77.0,
-    76.59
+    77.18
    ]
   },
   "VOO": {
