@@ -108,10 +108,33 @@
    ],
    "fuente": "estimado por el agente",
    "run": "https://github.com/emareynares-svg/agente-top200/actions/runs/46270068845"
+  },
+  {
+   "fecha": "2026-12-01T13:58:32+00:00",
+   "modo": "mensual",
+   "origen": "automática",
+   "resultado": "ok",
+   "duracion_min": 3.6,
+   "llamadas": 50,
+   "tokens_in": 76805,
+   "tokens_out": 64710,
+   "costo": 0.8007,
+   "cortada": false,
+   "por_modelo": [
+    {
+     "modelo": "claude-sonnet-5-5",
+     "llamadas": 50,
+     "tokens_in": 76805,
+     "tokens_out": 64710,
+     "costo": 0.8007
+    }
+   ],
+   "fuente": "estimado por el agente",
+   "run": "https://github.com/emareynares-svg/agente-top200/actions/runs/46662039321"
   }
  ],
- "actualizado": "2026-11-29T13:58:36+00:00",
- "total": 5.8272,
+ "actualizado": "2026-12-01T14:02:06+00:00",
+ "total": 6.6279,
  "cargas": [
   {
    "fecha": "2026-11-10",
