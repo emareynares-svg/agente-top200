@@ -7,26 +7,26 @@
    "zona_compra": false
   },
   "MO": {
-   "veces": 2,
-   "ultima": "2026-11-22",
+   "veces": 3,
+   "ultima": "2026-12-06",
    "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
   "MFG": {
-   "veces": 2,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 3,
+   "ultima": "2026-12-06",
+   "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
   "META": {
-   "veces": 2,
-   "ultima": "2026-11-22",
+   "veces": 3,
+   "ultima": "2026-12-06",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "CRM": {
-   "veces": 3,
-   "ultima": "2026-11-22",
+   "veces": 4,
+   "ultima": "2026-12-06",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
@@ -67,8 +67,8 @@
    "zona_compra": false
   },
   "MU": {
-   "veces": 4,
-   "ultima": "2026-11-29",
+   "veces": 5,
+   "ultima": "2026-12-06",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
@@ -85,26 +85,26 @@
    "zona_compra": false
   },
   "ASML": {
-   "veces": 2,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 3,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "IBKR": {
-   "veces": 2,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 3,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "SCCO": {
-   "veces": 2,
-   "ultima": "2026-11-22",
-   "etiqueta": "Neutral",
+   "veces": 3,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "BKNG": {
-   "veces": 4,
-   "ultima": "2026-11-29",
+   "veces": 5,
+   "ultima": "2026-12-06",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -115,8 +115,8 @@
    "zona_compra": false
   },
   "LRCX": {
-   "veces": 2,
-   "ultima": "2026-11-22",
+   "veces": 3,
+   "ultima": "2026-12-06",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -139,10 +139,10 @@
    "zona_compra": false
   },
   "BBVA": {
-   "veces": 2,
-   "ultima": "2026-11-29",
-   "etiqueta": "Zona de compra (retroceso en tendencia alcista)",
-   "zona_compra": true
+   "veces": 3,
+   "ultima": "2026-12-06",
+   "etiqueta": "Neutral",
+   "zona_compra": false
   },
   "SNY": {
    "veces": 2,
@@ -171,6 +171,60 @@
   "T": {
    "veces": 2,
    "ultima": "2026-11-29",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "PM": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Tendencia sana",
+   "zona_compra": false
+  },
+  "NVS": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Tendencia sana",
+   "zona_compra": false
+  },
+  "MSFT": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Zona de compra (retroceso en tendencia alcista)",
+   "zona_compra": true
+  },
+  "PDD": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "WDC": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "HSBC": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "RIO": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "GOOG": {
+   "veces": 1,
+   "ultima": "2026-12-06",
+   "etiqueta": "Debilidad: no apurarse",
+   "zona_compra": false
+  },
+  "AMAT": {
+   "veces": 1,
+   "ultima": "2026-12-06",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   }
@@ -274,6 +328,31 @@
     "AVGO",
     "BKNG",
     "NVDA"
+   ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "tickers": [
+    "MO",
+    "PM",
+    "NVS",
+    "MSFT",
+    "MFG",
+    "META",
+    "PDD",
+    "MU",
+    "CRM",
+    "BBVA",
+    "WDC",
+    "HSBC",
+    "RIO",
+    "GOOG",
+    "AMAT",
+    "SCCO",
+    "ASML",
+    "IBKR",
+    "LRCX",
+    "BKNG"
    ]
   }
  ]
