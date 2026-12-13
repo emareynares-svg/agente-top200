@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:56:02+00:00",
+ "actualizado": "2026-12-13T14:19:09+00:00",
  "referencia": "VOO",
  "dias_minimos": 7,
  "fechas": [
@@ -8,101 +8,102 @@
   "2026-11-22",
   "2026-11-29",
   "2026-12-01",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-13"
  ],
  "senales": {
   "veredicto": [
    {
     "grupo": "Seguir de cerca",
-    "n": 45,
-    "rend_prom": -0.033368,
-    "ref_prom": -0.029195,
-    "exceso_prom": -0.004173,
-    "le_gano_pct": 0.488889
+    "n": 85,
+    "rend_prom": -0.041632,
+    "ref_prom": -0.05294,
+    "exceso_prom": 0.011308,
+    "le_gano_pct": 0.623529
    },
    {
     "grupo": "Candidata para el satélite",
-    "n": 5,
-    "rend_prom": -0.047377,
-    "ref_prom": -0.029195,
-    "exceso_prom": -0.018182,
-    "le_gano_pct": 0.2
+    "n": 15,
+    "rend_prom": -0.048203,
+    "ref_prom": -0.050179,
+    "exceso_prom": 0.001976,
+    "le_gano_pct": 0.6
    }
   ],
   "momento": [
    {
-    "grupo": "Evitar",
-    "n": 8,
-    "rend_prom": 0.02282,
-    "ref_prom": -0.020929,
-    "exceso_prom": 0.043749,
-    "le_gano_pct": 0.625
+    "grupo": "Esperar",
+    "n": 47,
+    "rend_prom": 0.000378,
+    "ref_prom": -0.032279,
+    "exceso_prom": 0.032657,
+    "le_gano_pct": 0.638298
    },
    {
-    "grupo": "Esperar",
-    "n": 33,
-    "rend_prom": 0.007924,
-    "ref_prom": -0.001198,
-    "exceso_prom": 0.009121,
-    "le_gano_pct": 0.484848
+    "grupo": "Evitar",
+    "n": 10,
+    "rend_prom": -0.027175,
+    "ref_prom": -0.047624,
+    "exceso_prom": 0.020449,
+    "le_gano_pct": 0.8
    },
    {
     "grupo": "Entrar de a poco",
-    "n": 19,
-    "rend_prom": -0.018201,
-    "ref_prom": -0.000257,
-    "exceso_prom": -0.017944,
-    "le_gano_pct": 0.421053
+    "n": 23,
+    "rend_prom": -0.04963,
+    "ref_prom": -0.031595,
+    "exceso_prom": -0.018035,
+    "le_gano_pct": 0.434783
    }
   ],
   "etiqueta": [
    {
     "grupo": "Sobrecomprada: esperar",
-    "n": 3,
-    "rend_prom": 0.012846,
-    "ref_prom": -0.032817,
-    "exceso_prom": 0.045663,
-    "le_gano_pct": 0.666667
-   },
-   {
-    "grupo": "Tendencia sana",
-    "n": 14,
-    "rend_prom": -0.002836,
-    "ref_prom": -0.025248,
-    "exceso_prom": 0.022412,
-    "le_gano_pct": 0.714286
-   },
-   {
-    "grupo": "Neutral",
-    "n": 40,
-    "rend_prom": -0.002106,
-    "ref_prom": -0.001297,
-    "exceso_prom": -0.000809,
-    "le_gano_pct": 0.4
-   },
-   {
-    "grupo": "Debilidad: no apurarse",
-    "n": 19,
-    "rend_prom": -0.022991,
-    "ref_prom": -0.012986,
-    "exceso_prom": -0.010005,
-    "le_gano_pct": 0.473684
+    "n": 4,
+    "rend_prom": 0.07827,
+    "ref_prom": -0.055278,
+    "exceso_prom": 0.133548,
+    "le_gano_pct": 1.0
    },
    {
     "grupo": "Sobrevendida en tendencia bajista: cautela",
     "n": 1,
-    "rend_prom": 0.022034,
-    "ref_prom": 0.05323,
-    "exceso_prom": -0.031196,
-    "le_gano_pct": 0.0
+    "rend_prom": 0.090957,
+    "ref_prom": 0.020282,
+    "exceso_prom": 0.070675,
+    "le_gano_pct": 1.0
+   },
+   {
+    "grupo": "Debilidad: no apurarse",
+    "n": 28,
+    "rend_prom": 0.006221,
+    "ref_prom": -0.040015,
+    "exceso_prom": 0.046235,
+    "le_gano_pct": 0.785714
+   },
+   {
+    "grupo": "Tendencia sana",
+    "n": 16,
+    "rend_prom": -0.039996,
+    "ref_prom": -0.05276,
+    "exceso_prom": 0.012764,
+    "le_gano_pct": 0.5
+   },
+   {
+    "grupo": "Neutral",
+    "n": 47,
+    "rend_prom": -0.040622,
+    "ref_prom": -0.032443,
+    "exceso_prom": -0.008179,
+    "le_gano_pct": 0.468085
    },
    {
     "grupo": "Zona de compra (retroceso en tendencia alcista)",
-    "n": 3,
-    "rend_prom": -0.131408,
-    "ref_prom": -0.032817,
-    "exceso_prom": -0.098591,
-    "le_gano_pct": 0.0
+    "n": 4,
+    "rend_prom": -0.142699,
+    "ref_prom": -0.055278,
+    "exceso_prom": -0.087421,
+    "le_gano_pct": 0.25
    }
   ]
  },
@@ -123,11 +124,11 @@
    "score": 72.32559,
    "motivo": null,
    "precio_eval": 119.647133,
-   "precio_actual": 114.43,
-   "rend": -0.043604,
-   "rend_ref": -0.029195,
-   "exceso": -0.014409,
-   "dias": 24
+   "precio_actual": 108.160004,
+   "rend": -0.096008,
+   "rend_ref": -0.059565,
+   "exceso": -0.036443,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -145,11 +146,11 @@
    "score": 66.060223,
    "motivo": null,
    "precio_eval": 76.339996,
-   "precio_actual": 79.279999,
-   "rend": 0.038512,
-   "rend_ref": -0.029195,
-   "exceso": 0.067707,
-   "dias": 24
+   "precio_actual": 75.410004,
+   "rend": -0.012182,
+   "rend_ref": -0.059565,
+   "exceso": 0.047383,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -167,11 +168,11 @@
    "score": 61.040629,
    "motivo": null,
    "precio_eval": 9.93,
-   "precio_actual": 9.99,
-   "rend": 0.006042,
-   "rend_ref": -0.029195,
-   "exceso": 0.035237,
-   "dias": 24
+   "precio_actual": 9.12,
+   "rend": -0.081571,
+   "rend_ref": -0.059565,
+   "exceso": -0.022006,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -189,11 +190,11 @@
    "score": 61.250582,
    "motivo": null,
    "precio_eval": 641.390015,
-   "precio_actual": 625.700012,
-   "rend": -0.024462,
-   "rend_ref": -0.029195,
-   "exceso": 0.004733,
-   "dias": 24
+   "precio_actual": 687.340027,
+   "rend": 0.071641,
+   "rend_ref": -0.059565,
+   "exceso": 0.131206,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -210,12 +211,12 @@
    "alerta_tesis": null,
    "score": 68.583928,
    "motivo": null,
-   "precio_eval": 18.280001,
-   "precio_actual": 16.49,
-   "rend": -0.097921,
-   "rend_ref": -0.029195,
-   "exceso": -0.068726,
-   "dias": 24
+   "precio_eval": 17.823839,
+   "precio_actual": 15.56,
+   "rend": -0.127012,
+   "rend_ref": -0.059565,
+   "exceso": -0.067447,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -233,11 +234,11 @@
    "score": 66.18413,
    "motivo": null,
    "precio_eval": 395.51001,
-   "precio_actual": 387.48999,
-   "rend": -0.020278,
-   "rend_ref": -0.029195,
-   "exceso": 0.008917,
-   "dias": 24
+   "precio_actual": 448.529999,
+   "rend": 0.134055,
+   "rend_ref": -0.059565,
+   "exceso": 0.19362,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -255,11 +256,11 @@
    "score": 86.896328,
    "motivo": null,
    "precio_eval": 79.400002,
-   "precio_actual": 83.940002,
-   "rend": 0.057179,
-   "rend_ref": -0.029195,
-   "exceso": 0.086374,
-   "dias": 24
+   "precio_actual": 91.519997,
+   "rend": 0.152645,
+   "rend_ref": -0.059565,
+   "exceso": 0.21221,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -277,11 +278,11 @@
    "score": 84.245411,
    "motivo": null,
    "precio_eval": 107.498749,
-   "precio_actual": 102.459999,
-   "rend": -0.046873,
-   "rend_ref": -0.029195,
-   "exceso": -0.017678,
-   "dias": 24
+   "precio_actual": 85.589996,
+   "rend": -0.203805,
+   "rend_ref": -0.059565,
+   "exceso": -0.14424,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -299,11 +300,11 @@
    "score": 73.28464,
    "motivo": null,
    "precio_eval": 168.620499,
-   "precio_actual": 138.809998,
-   "rend": -0.17679,
-   "rend_ref": -0.029195,
-   "exceso": -0.147595,
-   "dias": 24
+   "precio_actual": 127.529999,
+   "rend": -0.243686,
+   "rend_ref": -0.059565,
+   "exceso": -0.184121,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -320,12 +321,12 @@
    "alerta_tesis": null,
    "score": 72.687644,
    "motivo": null,
-   "precio_eval": 396.480011,
-   "precio_actual": 358.410004,
-   "rend": -0.09602,
-   "rend_ref": -0.029195,
-   "exceso": -0.066825,
-   "dias": 24
+   "precio_eval": 395.249115,
+   "precio_actual": 330.970001,
+   "rend": -0.162629,
+   "rend_ref": -0.059565,
+   "exceso": -0.103064,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -343,11 +344,11 @@
    "score": 71.14381,
    "motivo": null,
    "precio_eval": 40.700001,
-   "precio_actual": 41.23,
-   "rend": 0.013022,
-   "rend_ref": -0.029195,
-   "exceso": 0.042217,
-   "dias": 24
+   "precio_actual": 40.669998,
+   "rend": -0.000737,
+   "rend_ref": -0.059565,
+   "exceso": 0.058828,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -365,11 +366,11 @@
    "score": 81.63831,
    "motivo": null,
    "precio_eval": 725.109985,
-   "precio_actual": 727.080017,
-   "rend": 0.002717,
-   "rend_ref": -0.029195,
-   "exceso": 0.031912,
-   "dias": 24
+   "precio_actual": 756.75,
+   "rend": 0.043635,
+   "rend_ref": -0.059565,
+   "exceso": 0.1032,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -387,11 +388,11 @@
    "score": 70.879547,
    "motivo": null,
    "precio_eval": 501.619995,
-   "precio_actual": 543.119995,
-   "rend": 0.082732,
-   "rend_ref": -0.029195,
-   "exceso": 0.111927,
-   "dias": 24
+   "precio_actual": 509.540009,
+   "rend": 0.015789,
+   "rend_ref": -0.059565,
+   "exceso": 0.075354,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -409,11 +410,11 @@
    "score": 66.659583,
    "motivo": null,
    "precio_eval": 52.709999,
-   "precio_actual": 42.799999,
-   "rend": -0.18801,
-   "rend_ref": -0.029195,
-   "exceso": -0.158815,
-   "dias": 24
+   "precio_actual": 44.77,
+   "rend": -0.150636,
+   "rend_ref": -0.059565,
+   "exceso": -0.091071,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -431,11 +432,11 @@
    "score": 62.977861,
    "motivo": null,
    "precio_eval": 195.03688,
-   "precio_actual": 177.089996,
-   "rend": -0.092018,
-   "rend_ref": -0.029195,
-   "exceso": -0.062823,
-   "dias": 24
+   "precio_actual": 169.669998,
+   "rend": -0.130062,
+   "rend_ref": -0.059565,
+   "exceso": -0.070497,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -453,11 +454,11 @@
    "score": 61.898512,
    "motivo": null,
    "precio_eval": 1507.849976,
-   "precio_actual": 1323.349976,
-   "rend": -0.12236,
-   "rend_ref": -0.029195,
-   "exceso": -0.093165,
-   "dias": 24
+   "precio_actual": 1313.109985,
+   "rend": -0.129151,
+   "rend_ref": -0.059565,
+   "exceso": -0.069586,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -475,11 +476,11 @@
    "score": 60.685468,
    "motivo": null,
    "precio_eval": 77.442772,
-   "precio_actual": 75.040001,
-   "rend": -0.031026,
-   "rend_ref": -0.029195,
-   "exceso": -0.001831,
-   "dias": 24
+   "precio_actual": 77.120003,
+   "rend": -0.004168,
+   "rend_ref": -0.059565,
+   "exceso": 0.055397,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -496,12 +497,12 @@
    "alerta_tesis": null,
    "score": 80.188067,
    "motivo": null,
-   "precio_eval": 159.259995,
-   "precio_actual": 150.5,
-   "rend": -0.055004,
-   "rend_ref": -0.029195,
-   "exceso": -0.025809,
-   "dias": 24
+   "precio_eval": 158.81871,
+   "precio_actual": 155.470001,
+   "rend": -0.021085,
+   "rend_ref": -0.059565,
+   "exceso": 0.03848,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -519,11 +520,11 @@
    "score": 67.185881,
    "motivo": null,
    "precio_eval": 63.259998,
-   "precio_actual": 57.98,
-   "rend": -0.083465,
-   "rend_ref": -0.029195,
-   "exceso": -0.05427,
-   "dias": 24
+   "precio_actual": 61.889999,
+   "rend": -0.021657,
+   "rend_ref": -0.059565,
+   "exceso": 0.037908,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -541,11 +542,11 @@
    "score": 60.615008,
    "motivo": null,
    "precio_eval": 222.035706,
-   "precio_actual": 196.5,
-   "rend": -0.115007,
-   "rend_ref": -0.029195,
-   "exceso": -0.085812,
-   "dias": 24
+   "precio_actual": 182.149994,
+   "rend": -0.179636,
+   "rend_ref": -0.059565,
+   "exceso": -0.120072,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -565,11 +566,11 @@
    "valuacion": "Barata",
    "resumen": "SK hynix es uno de los mayores fabricantes de memorias DRAM y NAND del mundo (clave en memoria HBM para IA), con sede en Corea del Sur. Aparece en el screener por márgenes extraordinarios (~70-80%), ROIC alto, caja neta y múltiplos aparentemente muy bajos (P/E forward ~2,3x, EV/EBITDA ~3,6x).",
    "precio_eval": 1188980.0,
-   "precio_actual": 1253000.0,
-   "rend": 0.053844,
-   "rend_ref": -0.029195,
-   "exceso": 0.08304,
-   "dias": 24
+   "precio_actual": 1165000.0,
+   "rend": -0.020169,
+   "rend_ref": -0.059565,
+   "exceso": 0.039396,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -589,11 +590,11 @@
    "valuacion": "Razonable",
    "resumen": "Sandisk fabrica y vende almacenamiento basado en memoria NAND flash (SSD, almacenamiento embebido, tarjetas y USB) para PC, móviles, automotriz e industria. Aparece en el screener porque los números de este momento son extraordinarios: ROIC 73%, márgenes operativos ~80% y múltiplos de apenas 3-7x ganancias.",
    "precio_eval": 107.498749,
-   "precio_actual": 102.459999,
-   "rend": -0.046873,
-   "rend_ref": -0.029195,
-   "exceso": -0.017678,
-   "dias": 24
+   "precio_actual": 85.589996,
+   "rend": -0.203805,
+   "rend_ref": -0.059565,
+   "exceso": -0.14424,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -613,11 +614,11 @@
    "valuacion": "Razonable",
    "resumen": "Micron es un fabricante estadounidense de memoria DRAM (incluida HBM) y NAND, con exposición a centros de datos/IA, móviles y automotriz. Aparece en el screener por métricas de rentabilidad extremas (ROIC ~60%, márgenes operativos ~81%) combinadas con múltiplos aparentemente muy bajos (P/E forward 3,4x, PEG 0,16).",
    "precio_eval": 725.109985,
-   "precio_actual": 727.080017,
-   "rend": 0.002717,
-   "rend_ref": -0.029195,
-   "exceso": 0.031912,
-   "dias": 24
+   "precio_actual": 756.75,
+   "rend": 0.043635,
+   "rend_ref": -0.059565,
+   "exceso": 0.1032,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -636,12 +637,12 @@
    "veredicto": "Candidata para el satélite",
    "valuacion": "Razonable",
    "resumen": "Booking Holdings es la mayor agencia de viajes online del mundo (Booking.com, Priceline, Agoda, entre otras) y cobra comisión por reservas de alojamiento, vuelos y otros servicios. Aparece en el screener por su retorno sobre capital excepcional (ROIC ~51%), márgenes altísimos y múltiplos que hoy resultan bajos para ese nivel de calidad (P/E forward ~13x, FCF yield ~6,4%).",
-   "precio_eval": 159.259995,
-   "precio_actual": 150.5,
-   "rend": -0.055004,
-   "rend_ref": -0.029195,
-   "exceso": -0.025809,
-   "dias": 24
+   "precio_eval": 158.81871,
+   "precio_actual": 155.470001,
+   "rend": -0.021085,
+   "rend_ref": -0.059565,
+   "exceso": 0.03848,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -661,11 +662,11 @@
    "valuacion": "Barata",
    "resumen": "CNOOC es la petrolera offshore estatal china: explora y produce crudo y gas, sobre todo en los mares de Bohai y del Sur de China, con activos en varios continentes. Aparece en el screener por rentabilidad alta (ROIC ~14,7%), caja neta, FCF consistente y múltiplos muy bajos (P/E forward ~5,8x, EV/EBITDA ~3x).",
    "precio_eval": 22.76,
-   "precio_actual": 21.139999,
-   "rend": -0.071178,
-   "rend_ref": -0.029195,
-   "exceso": -0.041982,
-   "dias": 24
+   "precio_actual": 21.040001,
+   "rend": -0.075571,
+   "rend_ref": -0.059565,
+   "exceso": -0.016006,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -685,11 +686,11 @@
    "valuacion": "Razonable",
    "resumen": "NVIDIA diseña GPUs y plataformas de cómputo y redes para centros de datos de IA, además de gráficos para gaming y workstations. Aparece en el screener por su calidad extrema (ROIC ~73%, márgenes operativos ~66%, caja neta, FCF positivo y consistente) combinada con múltiplos de valor que hoy lucen razonables frente a su crecimiento (P/E forward ~10,6 y PEG ~0,22).",
    "precio_eval": 168.620499,
-   "precio_actual": 138.809998,
-   "rend": -0.17679,
-   "rend_ref": -0.029195,
-   "exceso": -0.147595,
-   "dias": 24
+   "precio_actual": 127.529999,
+   "rend": -0.243686,
+   "rend_ref": -0.059565,
+   "exceso": -0.184121,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -708,12 +709,12 @@
    "veredicto": "Candidata para el satélite",
    "valuacion": "Razonable",
    "resumen": "TSMC es la mayor fundición de semiconductores del mundo: fabrica chips por encargo para terceros (diseñadores de IA, móviles, HPC). Aparece en el screener por rentabilidad extraordinaria (ROIC 26,7%, margen operativo 58,7%), caja neta y un múltiplo forward razonable (P/E 16,8, PEG 0,71).",
-   "precio_eval": 396.480011,
-   "precio_actual": 358.410004,
-   "rend": -0.09602,
-   "rend_ref": -0.029195,
-   "exceso": -0.066825,
-   "dias": 24
+   "precio_eval": 395.249115,
+   "precio_actual": 330.970001,
+   "rend": -0.162629,
+   "rend_ref": -0.059565,
+   "exceso": -0.103064,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -733,11 +734,11 @@
    "valuacion": "Razonable",
    "resumen": "Newmont es la mayor productora de oro del mundo, con minas en América, Australia y África, además de algo de cobre, plata y zinc como subproductos. Aparece en el screener por márgenes muy altos (operativo ~50%), balance prácticamente sin deuda neta y valuación moderada (P/E forward ~12, EV/EBITDA ~7,2).",
    "precio_eval": 119.647133,
-   "precio_actual": 114.43,
-   "rend": -0.043604,
-   "rend_ref": -0.029195,
-   "exceso": -0.014409,
-   "dias": 24
+   "precio_actual": 108.160004,
+   "rend": -0.096008,
+   "rend_ref": -0.059565,
+   "exceso": -0.036443,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -757,11 +758,11 @@
    "valuacion": "Razonable",
    "resumen": "CXMT es el mayor fabricante chino de memoria DRAM (DDR4/DDR5/LPDDR), con sede en Hefei y fundada en 2016. Aparece en el screener por márgenes extraordinarios, ventas casi duplicándose, caja neta y múltiplos forward bajos, aunque los datos son inconsistentes y el score de calidad es apenas mediocre.",
    "precio_eval": 40.450001,
-   "precio_actual": 39.299999,
-   "rend": -0.02843,
-   "rend_ref": -0.029195,
-   "exceso": 0.000765,
-   "dias": 24
+   "precio_actual": 39.77,
+   "rend": -0.016811,
+   "rend_ref": -0.059565,
+   "exceso": 0.042754,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -781,11 +782,11 @@
    "valuacion": "Barata",
    "resumen": "Novo Nordisk es una farmacéutica danesa líder en diabetes y obesidad (GLP-1). Aparece en el screener por sus rentabilidades extraordinarias (ROIC ~33%, margen operativo 40%) combinadas con un P/E de ~10-12x, muy por debajo de su historia reciente.",
    "precio_eval": 40.700001,
-   "precio_actual": 41.23,
-   "rend": 0.013022,
-   "rend_ref": -0.029195,
-   "exceso": 0.042217,
-   "dias": 24
+   "precio_actual": 40.669998,
+   "rend": -0.000737,
+   "rend_ref": -0.059565,
+   "exceso": 0.058828,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -805,11 +806,11 @@
    "valuacion": "Razonable",
    "resumen": "Seagate fabrica discos rígidos (HDD) y soluciones de almacenamiento de datos, con fuerte exposición a centros de datos e hiperescala. Aparece en el screener por rentabilidad extraordinaria (ROIC ~60%, margen operativo ~49%), deuda baja y un P/E forward de ~7.5 que luce muy barato frente al trailing de ~25.8.",
    "precio_eval": 501.619995,
-   "precio_actual": 543.119995,
-   "rend": 0.082732,
-   "rend_ref": -0.029195,
-   "exceso": 0.111927,
-   "dias": 24
+   "precio_actual": 509.540009,
+   "rend": 0.015789,
+   "rend_ref": -0.059565,
+   "exceso": 0.075354,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -829,11 +830,11 @@
    "valuacion": "Barata",
    "resumen": "CATL es el mayor fabricante mundial de baterías para vehículos eléctricos y almacenamiento de energía, con base en China. Aparece en el screener por combinar buena rentabilidad (ROIC 18%, ROE 24%), caja neta, FCF positivo todos los años y una valuación baja (P/E forward ~10,7x, EV/EBITDA ~7,7x).",
    "precio_eval": 249.949997,
-   "precio_actual": 205.020004,
-   "rend": -0.179756,
-   "rend_ref": -0.029195,
-   "exceso": -0.150561,
-   "dias": 24
+   "precio_actual": 206.339996,
+   "rend": -0.174475,
+   "rend_ref": -0.059565,
+   "exceso": -0.11491,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -853,11 +854,11 @@
    "valuacion": "Cara",
    "resumen": "Rolls-Royce diseña y mantiene sistemas de potencia críticos: motores para aviación civil (con negocio de posventa/servicios), defensa (incluidos reactores nucleares de submarinos) y Power Systems. Aparece en el screener por sus retornos sobre capital extraordinarios, caja neta y FCF consistente, aunque con valuación exigente.",
    "precio_eval": 1330.800049,
-   "precio_actual": 1406.199951,
-   "rend": 0.056658,
-   "rend_ref": -0.029195,
-   "exceso": 0.085853,
-   "dias": 24
+   "precio_actual": 1424.599976,
+   "rend": 0.070484,
+   "rend_ref": -0.059565,
+   "exceso": 0.130049,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -876,12 +877,12 @@
    "veredicto": "Seguir de cerca",
    "valuacion": "Barata",
    "resumen": "Petrobras es la petrolera integrada estatal de Brasil (exploración y producción, refinación y gas/bajo carbono), con fuerte peso en pre-sal. Aparece en el screener por rentabilidad muy alta (ROIC 22%, margen operativo 45%) combinada con múltiplos muy bajos (P/E ~4,6, FCF yield 14%, dividend yield reportado de 7,79).",
-   "precio_eval": 18.280001,
-   "precio_actual": 16.49,
-   "rend": -0.097921,
-   "rend_ref": -0.029195,
-   "exceso": -0.068726,
-   "dias": 24
+   "precio_eval": 17.823839,
+   "precio_actual": 15.56,
+   "rend": -0.127012,
+   "rend_ref": -0.059565,
+   "exceso": -0.067447,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -901,11 +902,11 @@
    "valuacion": "Razonable",
    "resumen": "Kweichow Moutai es el mayor productor de baijiu premium de China (marca Moutai), con márgenes y retornos sobre capital fuera de lo común. Aparece en el screener por su calidad muy alta (ROIC ~35%, margen operativo 66%, caja neta, FCF consistente) combinada con una valuación que, tras la corrección, ya no luce extrema (P/E forward ~20).",
    "precio_eval": 1439.0,
-   "precio_actual": 1513.0,
-   "rend": 0.051425,
-   "rend_ref": -0.029195,
-   "exceso": 0.08062,
-   "dias": 24
+   "precio_actual": 1542.0,
+   "rend": 0.071577,
+   "rend_ref": -0.059565,
+   "exceso": 0.131142,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -925,11 +926,11 @@
    "valuacion": "Razonable",
    "resumen": "AppLovin es una plataforma de publicidad móvil y CTV potenciada por IA (Axon, MAX, Adjust, Wurl) con márgenes extraordinarios. Aparece en el screener por su calidad financiera sobresaliente (ROIC ~64%, margen operativo ~78%, FCF consistente, deuda casi nula) combinada con múltiplos que, al menos en apariencia, no son exagerados (PE forward ~18, PEG ~0,87).",
    "precio_eval": 395.51001,
-   "precio_actual": 387.48999,
-   "rend": -0.020278,
-   "rend_ref": -0.029195,
-   "exceso": 0.008917,
-   "dias": 24
+   "precio_actual": 448.529999,
+   "rend": 0.134055,
+   "rend_ref": -0.059565,
+   "exceso": 0.19362,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -949,11 +950,11 @@
    "valuacion": "Barata",
    "resumen": "Samsung Electronics es un conglomerado surcoreano de electrónica de consumo, celulares, electrodomésticos y semiconductores (memoria, foundry, pantallas y Harman). Aparece en el screener por múltiplos extremadamente bajos (P/E forward ~2,6x, EV/EBITDA ~3,4x), caja neta y dividendo reportado muy alto, con un score de valor de 94 pero calidad apenas media (47).",
    "precio_eval": 198900.0,
-   "precio_actual": 188800.0,
-   "rend": -0.050779,
-   "rend_ref": -0.029195,
-   "exceso": -0.021584,
-   "dias": 24
+   "precio_actual": 175900.0,
+   "rend": -0.115636,
+   "rend_ref": -0.059565,
+   "exceso": -0.056071,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -973,11 +974,11 @@
    "valuacion": "Razonable",
    "resumen": "Netflix es la mayor plataforma de streaming de video del mundo (series, películas, juegos y contenido en vivo), con modelo de suscripción global. Aparece en el screener por combinar rentabilidad muy alta (ROIC ~28%, margen operativo ~35%) con una valuación que hoy luce comprimida (P/E forward ~16,7x, FCF yield ~9,9%).",
    "precio_eval": 63.259998,
-   "precio_actual": 57.98,
-   "rend": -0.083465,
-   "rend_ref": -0.029195,
-   "exceso": -0.05427,
-   "dias": 24
+   "precio_actual": 61.889999,
+   "rend": -0.021657,
+   "rend_ref": -0.059565,
+   "exceso": 0.037908,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -997,11 +998,11 @@
    "valuacion": "Barata",
    "resumen": "Tencent es un conglomerado chino de internet: mensajería y redes sociales (WeChat), videojuegos, contenido digital, publicidad, fintech y servicios en la nube/empresas. Aparece en el screener por combinar márgenes muy altos (operativo ~33%, neto ~30%), caja neta prácticamente neutra y múltiplos bajos (P/E forward ~12,7x) tras una caída fuerte desde máximos.",
    "precio_eval": 52.709999,
-   "precio_actual": 42.799999,
-   "rend": -0.18801,
-   "rend_ref": -0.029195,
-   "exceso": -0.158815,
-   "dias": 24
+   "precio_actual": 44.77,
+   "rend": -0.150636,
+   "rend_ref": -0.059565,
+   "exceso": -0.091071,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1021,11 +1022,11 @@
    "valuacion": "Razonable",
    "resumen": "Altria es el mayor fabricante de cigarrillos de EE.UU. (Marlboro) y avanza en productos orales y sin humo (on!, NJOY). Aparece en el screener por su rentabilidad extrema (ROIC 35%, margen operativo 61%), flujo de caja consistente y múltiplos bajos (P/E forward ~12,9x, FCF yield 5,6%).",
    "precio_eval": 76.339996,
-   "precio_actual": 79.279999,
-   "rend": 0.038512,
-   "rend_ref": -0.029195,
-   "exceso": 0.067707,
-   "dias": 24
+   "precio_actual": 75.410004,
+   "rend": -0.012182,
+   "rend_ref": -0.059565,
+   "exceso": 0.047383,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1045,11 +1046,11 @@
    "valuacion": "Cara",
    "resumen": "Siemens Energy es una fabricante alemana de tecnología energética: turbinas de gas y vapor, equipos de red (transformadores, HVDC) y la unidad eólica Siemens Gamesa. Aparece en el screener por rentabilidad sobre capital (ROIC ~15,6%), caja neta, FCF consistente y crecimiento fuerte de ventas y ganancias.",
    "precio_eval": 121.540001,
-   "precio_actual": 129.339996,
-   "rend": 0.064176,
-   "rend_ref": -0.029195,
-   "exceso": 0.093371,
-   "dias": 24
+   "precio_actual": 122.599998,
+   "rend": 0.008721,
+   "rend_ref": -0.059565,
+   "exceso": 0.068286,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1069,11 +1070,11 @@
    "valuacion": "Barata",
    "resumen": "Capital One es un holding financiero estadounidense cuyo negocio central son las tarjetas de crédito, con banca de consumo y comercial como segmentos complementarios (EE.UU., Canadá y Reino Unido). Aparece en el screener por su score de valor muy alto (86,5): P/E forward ~8,2x, P/B ~1,1x y crecimiento de ventas y ganancias de ~16%.",
    "precio_eval": 195.03688,
-   "precio_actual": 177.089996,
-   "rend": -0.092018,
-   "rend_ref": -0.029195,
-   "exceso": -0.062823,
-   "dias": 24
+   "precio_actual": 169.669998,
+   "rend": -0.130062,
+   "rend_ref": -0.059565,
+   "exceso": -0.070497,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1093,11 +1094,11 @@
    "valuacion": "Barata",
    "resumen": "China Life es la mayor aseguradora de vida de China (seguros de vida, anualidades, salud y accidentes, para individuos y grupos), controlada por su casa matriz estatal. Aparece en el screener por valuación muy baja (P/E forward ~8,5x, PEG 0,76) con un ROE de ~12%, aunque el puntaje de calidad es mediocre y hay alerta por caída de ventas.",
    "precio_eval": 34.950001,
-   "precio_actual": 35.709999,
-   "rend": 0.021745,
-   "rend_ref": -0.029195,
-   "exceso": 0.05094,
-   "dias": 24
+   "precio_actual": 35.5,
+   "rend": 0.015737,
+   "rend_ref": -0.059565,
+   "exceso": 0.075302,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1117,11 +1118,11 @@
    "valuacion": "Cara",
    "resumen": "ASML fabrica los sistemas de litografía (incluida la EUV, de la que es proveedor prácticamente exclusivo) que las fabricantes de chips necesitan para producir semiconductores avanzados. Aparece en el screener por su calidad excepcional (ROIC ~40%, márgenes operativos de 44%, caja neta) con una valuación forward que no es extrema para su crecimiento.",
    "precio_eval": 1507.849976,
-   "precio_actual": 1323.349976,
-   "rend": -0.12236,
-   "rend_ref": -0.029195,
-   "exceso": -0.093165,
-   "dias": 24
+   "precio_actual": 1313.109985,
+   "rend": -0.129151,
+   "rend_ref": -0.059565,
+   "exceso": -0.069586,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1141,11 +1142,11 @@
    "valuacion": "Barata",
    "resumen": "Mizuho es uno de los tres megabancos de Japón (banca corporativa, de inversión, fiduciaria y de valores, con presencia en Américas, Europa y Asia). Aparece en el screener por un score de valor alto (80/100): PE forward ~7,1x, PB 1,66x, ROE ~12,5% y fuerte crecimiento de ganancias.",
    "precio_eval": 9.93,
-   "precio_actual": 9.99,
-   "rend": 0.006042,
-   "rend_ref": -0.029195,
-   "exceso": 0.035237,
-   "dias": 24
+   "precio_actual": 9.12,
+   "rend": -0.081571,
+   "rend_ref": -0.059565,
+   "exceso": -0.022006,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1165,11 +1166,11 @@
    "valuacion": "Razonable",
    "resumen": "Interactive Brokers es un broker electrónico automatizado que ofrece ejecución, custodia y financiamiento de margen sobre acciones, opciones, futuros, divisas, bonos y cripto, tanto a clientes individuales como institucionales. Aparece en el screener por su alta rentabilidad (ROIC/ROE ~24%), márgenes operativos muy altos, flujo de caja consistente y fuerte crecimiento, aunque el puntaje de valor es bajo (36/100).",
    "precio_eval": 77.442772,
-   "precio_actual": 75.040001,
-   "rend": -0.031026,
-   "rend_ref": -0.029195,
-   "exceso": -0.001831,
-   "dias": 24
+   "precio_actual": 77.120003,
+   "rend": -0.004168,
+   "rend_ref": -0.059565,
+   "exceso": 0.055397,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1189,11 +1190,11 @@
    "valuacion": "Razonable",
    "resumen": "Meta es la dueña de Facebook, Instagram, WhatsApp y Messenger (Family of Apps), con un negocio publicitario enorme, y una división de apuestas de largo plazo en realidad virtual y lentes con IA (Reality Labs). Aparece en el screener por combinar rentabilidad excepcional (ROIC 22%, margen operativo 35%) con múltiplos que no son exigentes para una empresa que crece ventas casi 20%.",
    "precio_eval": 641.390015,
-   "precio_actual": 625.700012,
-   "rend": -0.024462,
-   "rend_ref": -0.029195,
-   "exceso": 0.004733,
-   "dias": 24
+   "precio_actual": 687.340027,
+   "rend": 0.071641,
+   "rend_ref": -0.059565,
+   "exceso": 0.131206,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1213,11 +1214,11 @@
    "valuacion": "Cara",
    "resumen": "Advantest fabrica equipos de testeo automatizado (ATE) para semiconductores, con fuerte exposición a chips de IA/SoC y memoria, y es líder global en su nicho. Aparece en el screener por su calidad excepcional (ROIC 47%, márgenes operativos de ~56%, caja neta), a pesar de que el componente de valor es flojo.",
    "precio_eval": 29690.0,
-   "precio_actual": 27950.0,
-   "rend": -0.058606,
-   "rend_ref": -0.029195,
-   "exceso": -0.029411,
-   "dias": 24
+   "precio_actual": 25500.0,
+   "rend": -0.141125,
+   "rend_ref": -0.059565,
+   "exceso": -0.08156,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1237,11 +1238,11 @@
    "valuacion": "Razonable",
    "resumen": "Schneider Electric es un líder europeo en gestión de energía y automatización industrial (baja y media tensión, UPS, refrigeración para data centers, software de edificios y fábricas). Aparece en el screener por la combinación de FCF positivo todos los años, ROIC razonable y un puntaje de valor alto frente a su historia, con el precio unos 25% por debajo del máximo de 52 semanas.",
    "precio_eval": 235.350006,
-   "precio_actual": 231.300003,
-   "rend": -0.017208,
-   "rend_ref": -0.029195,
-   "exceso": 0.011987,
-   "dias": 24
+   "precio_actual": 226.0,
+   "rend": -0.039728,
+   "rend_ref": -0.059565,
+   "exceso": 0.019837,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1261,11 +1262,11 @@
    "valuacion": "Barata",
    "resumen": "ICBC es uno de los mayores bancos del mundo por activos: banca corporativa, personal y tesorería, principalmente en China continental. Aparece en el screener por su valuación muy deprimida (P/E ~6,3-6,7x, P/B 0,6x), dividendo de ~4,7% y rentabilidad estable, aunque con un score de calidad más flojo (43/100).",
    "precio_eval": 7.99,
-   "precio_actual": 7.775,
-   "rend": -0.026909,
-   "rend_ref": -0.029195,
-   "exceso": 0.002286,
-   "dias": 24
+   "precio_actual": 7.52,
+   "rend": -0.058824,
+   "rend_ref": -0.059565,
+   "exceso": 0.000741,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1285,11 +1286,11 @@
    "valuacion": "Razonable",
    "resumen": "Lam Research fabrica equipos de deposición y grabado (etch) que las fábricas de chips usan para producir circuitos integrados, con servicios y refurbishing como complemento. Aparece en el screener por su rentabilidad excepcional (ROIC ~46%, margen operativo ~40%), caja neta y un precio que, medido por P/E forward y PEG, no luce exigente frente a su calidad.",
    "precio_eval": 222.035706,
-   "precio_actual": 196.5,
-   "rend": -0.115007,
-   "rend_ref": -0.029195,
-   "exceso": -0.085812,
-   "dias": 24
+   "precio_actual": 182.149994,
+   "rend": -0.179636,
+   "rend_ref": -0.059565,
+   "exceso": -0.120072,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1309,11 +1310,11 @@
    "valuacion": "Razonable",
    "resumen": "LVMH es el mayor conglomerado de lujo del mundo (moda y cuero, vinos y espirits, perfumería, relojería y joyería, retail selectivo). Aparece en el screener porque combina márgenes brutos y operativos altos con una valuación que, tras caer cerca de 39% desde su máximo de 52 semanas, se ubica en múltiplos poco habituales para este negocio.",
    "precio_eval": 395.427032,
-   "precio_actual": 396.649994,
-   "rend": 0.003093,
-   "rend_ref": -0.029195,
-   "exceso": 0.032288,
-   "dias": 24
+   "precio_actual": 388.0,
+   "rend": -0.018782,
+   "rend_ref": -0.059565,
+   "exceso": 0.040783,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1333,11 +1334,11 @@
    "valuacion": "Cara",
    "resumen": "Southern Copper es una de las mayores mineras de cobre del mundo, con minas en Perú y México, y subproductos como molibdeno, plata y oro. Aparece en el screener por su rentabilidad excepcional (ROIC 25,6%, márgenes operativos ~60%), deuda casi nula y FCF positivo todos los años; el puntaje de valor, en cambio, es flojo (44,9 vs 73,5 de calidad).",
    "precio_eval": 170.360001,
-   "precio_actual": 152.710007,
-   "rend": -0.103604,
-   "rend_ref": -0.029195,
-   "exceso": -0.074409,
-   "dias": 24
+   "precio_actual": 143.75,
+   "rend": -0.156199,
+   "rend_ref": -0.059565,
+   "exceso": -0.096634,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1357,11 +1358,11 @@
    "valuacion": "Cara",
    "resumen": "Safran es un proveedor francés de motores (junto a GE, a través de CFM International), equipamiento y defensa para la aviación, con un negocio de posventa muy rentable. Aparece en el screener por su ROIC alto (~38%), caja neta y FCF positivo todos los años, aunque su score de valor es flojo.",
    "precio_eval": 312.700012,
-   "precio_actual": 310.0,
-   "rend": -0.008635,
-   "rend_ref": -0.029195,
-   "exceso": 0.020561,
-   "dias": 24
+   "precio_actual": 325.399994,
+   "rend": 0.040614,
+   "rend_ref": -0.059565,
+   "exceso": 0.100179,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1381,11 +1382,11 @@
    "valuacion": "Razonable",
    "resumen": "Tokyo Electron fabrica equipos de producción de semiconductores (deposición, grabado por plasma, limpieza, coaters/developers) y es uno de los proveedores clave de la cadena de chips. Aparece en el screener por su alta rentabilidad sobre el capital (ROIC ~23%), caja neta y un P/E forward muy bajo (~7x).",
    "precio_eval": 9006.0,
-   "precio_actual": 8536.0,
-   "rend": -0.052187,
-   "rend_ref": -0.029195,
-   "exceso": -0.022992,
-   "dias": 24
+   "precio_actual": 7692.0,
+   "rend": -0.145903,
+   "rend_ref": -0.059565,
+   "exceso": -0.086338,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1405,11 +1406,11 @@
    "valuacion": "Barata",
    "resumen": "Salesforce es el líder global en software CRM en la nube y viene expandiéndose a IA empresarial con su plataforma Agentforce. Aparece en el screener por la combinación de márgenes altos y flujo de caja consistente con una valuación que luce baja (P/E forward ~13x, FCF yield ~10%).",
    "precio_eval": 213.479996,
-   "precio_actual": 180.229996,
-   "rend": -0.155752,
-   "rend_ref": -0.029195,
-   "exceso": -0.126557,
-   "dias": 24
+   "precio_actual": 164.550003,
+   "rend": -0.229202,
+   "rend_ref": -0.059565,
+   "exceso": -0.169637,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1429,11 +1430,11 @@
    "valuacion": "Razonable",
    "resumen": "Schwab es una de las mayores plataformas de brokerage, banca y gestión de patrimonio de EE.UU. (savings and loan holding con segmentos Investor Services y Advisor Services). Aparece en el screener por rentabilidad alta (ROIC/ROE ~21%, margen neto ~39%) con múltiplos razonables (P/E forward ~12, PEG ~0,77).",
    "precio_eval": 92.705429,
-   "precio_actual": 89.889999,
-   "rend": -0.03037,
-   "rend_ref": -0.029195,
-   "exceso": -0.001175,
-   "dias": 24
+   "precio_actual": 90.360001,
+   "rend": -0.0253,
+   "rend_ref": -0.059565,
+   "exceso": 0.034265,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1453,11 +1454,11 @@
    "valuacion": "Barata",
    "resumen": "China Merchants Bank es un banco comercial chino con fuerte foco en banca minorista y de patrimonio, y es de los mejor valorados del sistema bancario de su país. Aparece en el screener por su valuación baja (P/E ~7-8x, P/B ~1x), dividendo de ~4% y una rentabilidad (ROE ~11,5%) razonable para un banco.",
    "precio_eval": 54.5,
-   "precio_actual": 51.400002,
-   "rend": -0.056881,
-   "rend_ref": -0.029195,
-   "exceso": -0.027686,
-   "dias": 24
+   "precio_actual": 51.849998,
+   "rend": -0.048624,
+   "rend_ref": -0.059565,
+   "exceso": 0.010941,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1477,11 +1478,11 @@
    "valuacion": "Barata",
    "resumen": "TotalEnergies es una petrolera integrada francesa (upstream, GNL, refinación, marketing y un brazo creciente de electricidad/renovables). Aparece en el screener por valuación muy baja (P/E forward ~7,2x, EV/EBITDA ~4,6x), FCF yield de ~7,3% y deuda baja, aunque con un score de calidad mediocre (43/100).",
    "precio_eval": 87.879997,
-   "precio_actual": 87.419998,
-   "rend": -0.005234,
-   "rend_ref": -0.029195,
-   "exceso": 0.023961,
-   "dias": 24
+   "precio_actual": 81.839996,
+   "rend": -0.06873,
+   "rend_ref": -0.059565,
+   "exceso": -0.009165,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1501,11 +1502,11 @@
    "valuacion": "Razonable",
    "resumen": "Broadcom diseña semiconductores (conectividad de red, silicio a medida, almacenamiento) y software de infraestructura, con márgenes excepcionales y fuerte crecimiento. Aparece en el screener por su rentabilidad, generación de caja consistente y un P/E forward bajo respecto de su crecimiento.",
    "precio_eval": 331.980011,
-   "precio_actual": 317.179993,
-   "rend": -0.044581,
-   "rend_ref": -0.029195,
-   "exceso": -0.015386,
-   "dias": 24
+   "precio_actual": 350.799988,
+   "rend": 0.05669,
+   "rend_ref": -0.059565,
+   "exceso": 0.116255,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1525,11 +1526,11 @@
    "valuacion": "Barata",
    "resumen": "Bristol-Myers Squibb es una farmacéutica grande de EE.UU. con foco en oncología, inmunología, hematología, cardiovascular y neurociencia (Opdivo, Orencia, Yervoy, Reblozyl, Breyanzi). Aparece en el screener por su valuación muy baja (P/E forward ~9,3x, EV/EBITDA ~8,7x), márgenes altos y dividendo de ~4%.",
    "precio_eval": 62.799999,
-   "precio_actual": 64.879997,
-   "rend": 0.033121,
-   "rend_ref": -0.029195,
-   "exceso": 0.062316,
-   "dias": 24
+   "precio_actual": 59.900002,
+   "rend": -0.046178,
+   "rend_ref": -0.059565,
+   "exceso": 0.013387,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1549,11 +1550,11 @@
    "valuacion": "Cara",
    "resumen": "Hermès es la casa de lujo francesa de cuero (Birkin/Kelly), prêt-à-porter, seda, perfumes y relojes, con márgenes y retornos excepcionales. Aparece en el screener por su calidad (ROIC ~24%, margen operativo ~42%, caja neta, FCF consistente), no por valuación.",
    "precio_eval": 1345.5,
-   "precio_actual": 1301.0,
-   "rend": -0.033073,
-   "rend_ref": -0.029195,
-   "exceso": -0.003878,
-   "dias": 24
+   "precio_actual": 1230.0,
+   "rend": -0.085842,
+   "rend_ref": -0.059565,
+   "exceso": -0.026277,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1573,11 +1574,11 @@
    "valuacion": "Barata",
    "resumen": "China Mobile es el mayor operador de telecomunicaciones móviles de China continental y Hong Kong, con negocios crecientes en nube, centros de datos e IA. Aparece en el screener por su puntaje de valor muy alto (83,7): P/E ~12x, EV/EBITDA ~6,3x, P/B ~1,07x, FCF yield de 8,3% y caja neta.",
    "precio_eval": 81.050003,
-   "precio_actual": 77.050003,
-   "rend": -0.049352,
-   "rend_ref": -0.029195,
-   "exceso": -0.020157,
-   "dias": 24
+   "precio_actual": 77.150002,
+   "rend": -0.048118,
+   "rend_ref": -0.059565,
+   "exceso": 0.011446,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1597,11 +1598,11 @@
    "valuacion": "Razonable",
    "resumen": "UniCredit es un banco comercial paneuropeo (Italia, Alemania, Europa Central y del Este) con banca minorista, privada, corporativa y de inversión. Aparece en el screener por rentabilidad alta para un banco (ROE ~16%) combinada con múltiplos bajos (P/E forward ~9,6x, PEG 0,8).",
    "precio_eval": 80.344406,
-   "precio_actual": 77.809998,
-   "rend": -0.031544,
-   "rend_ref": -0.029195,
-   "exceso": -0.002349,
-   "dias": 24
+   "precio_actual": 77.690002,
+   "rend": -0.033038,
+   "rend_ref": -0.059565,
+   "exceso": 0.026527,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1621,11 +1622,11 @@
    "valuacion": "Cara",
    "resumen": "ABB es un conglomerado suizo de electrificación, motores y automatización industrial, con presencia global en utilities, industria e infraestructura. Aparece en el screener por su combinación de ROIC cercano al 19%, márgenes sólidos, FCF consistente y deuda casi nula.",
    "precio_eval": 68.980003,
-   "precio_actual": 70.519997,
-   "rend": 0.022325,
-   "rend_ref": -0.029195,
-   "exceso": 0.05152,
-   "dias": 24
+   "precio_actual": 68.239998,
+   "rend": -0.010728,
+   "rend_ref": -0.059565,
+   "exceso": 0.048837,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1645,11 +1646,11 @@
    "valuacion": "Razonable",
    "resumen": "BHP es una de las mineras diversificadas más grandes del mundo, con exposición a mineral de hierro, cobre y carbón siderúrgico. Aparece en el screener por su alto ROIC (~24%), márgenes operativos muy elevados (~43%), deuda mínima y FCF positivo todos los años analizados.",
    "precio_eval": 81.120003,
-   "precio_actual": 76.160004,
-   "rend": -0.061144,
-   "rend_ref": -0.029195,
-   "exceso": -0.031949,
-   "dias": 24
+   "precio_actual": 73.93,
+   "rend": -0.088634,
+   "rend_ref": -0.059565,
+   "exceso": -0.029069,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1669,11 +1670,11 @@
    "valuacion": "Razonable",
    "resumen": "Gilead es una biofarmacéutica estadounidense líder en antivirales (HIV con Biktarvy, hepatitis B/C) que viene diversificando hacia oncología (Trodelvy, terapias celulares). Aparece en el screener por su ROIC cercano al 20%, márgenes operativos muy altos, FCF consistente y un múltiplo forward razonable (~16,8x).",
    "precio_eval": 170.869995,
-   "precio_actual": 174.919998,
-   "rend": 0.023702,
-   "rend_ref": -0.029195,
-   "exceso": 0.052897,
-   "dias": 24
+   "precio_actual": 166.229996,
+   "rend": -0.027155,
+   "rend_ref": -0.059565,
+   "exceso": 0.03241,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1693,11 +1694,11 @@
    "valuacion": "Barata",
    "resumen": "AT&T es una de las mayores telcos de EE.UU.: telefonía móvil, fibra y banda ancha, con foco en conectividad tras desprenderse de los medios. Aparece en el screener por su valuación muy baja (P/E forward ~8,4, FCF yield ~8,1%, EV/EBITDA ~7,3) más un dividendo de ~5% y generación de caja consistente.",
    "precio_eval": 21.940001,
-   "precio_actual": 22.9,
-   "rend": 0.043756,
-   "rend_ref": -0.029195,
-   "exceso": 0.072951,
-   "dias": 24
+   "precio_actual": 22.530001,
+   "rend": 0.026892,
+   "rend_ref": -0.059565,
+   "exceso": 0.086456,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1717,11 +1718,11 @@
    "valuacion": "Razonable",
    "resumen": "BBVA es un banco universal español con fuerte presencia en México, Turquía y Sudamérica, además de banca digital. Aparece en el screener por una rentabilidad alta para un banco (ROE ~20%), múltiplos bajos (P/E forward ~9,9x, PEG ~0,74) y un dividendo de ~4,3%.",
    "precio_eval": 26.49,
-   "precio_actual": 23.52,
-   "rend": -0.112118,
-   "rend_ref": -0.029195,
-   "exceso": -0.082923,
-   "dias": 24
+   "precio_actual": 22.709999,
+   "rend": -0.142695,
+   "rend_ref": -0.059565,
+   "exceso": -0.08313,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -1741,11 +1742,11 @@
    "valuacion": "Barata",
    "resumen": "Sanofi es una farmacéutica francesa diversificada (inmunología e inflamación, enfermedades raras, oncología y una de las mayores franquicias de vacunas del mundo). Aparece en el screener por su valuación muy baja (P/E forward ~8,9, FCF yield ~8%, dividendo ~5%) con balance sano y flujos de caja consistentes.",
    "precio_eval": 48.23,
-   "precio_actual": 53.77,
-   "rend": 0.114866,
-   "rend_ref": -0.029195,
-   "exceso": 0.144061,
-   "dias": 24
+   "precio_actual": 52.830002,
+   "rend": 0.095376,
+   "rend_ref": -0.059565,
+   "exceso": 0.154941,
+   "dias": 31
   },
   {
    "fecha": "2026-12-01",
@@ -1765,11 +1766,11 @@
    "valuacion": "Razonable",
    "resumen": "CXMT es un fabricante chino de memorias DRAM (DDR4/DDR5, LPDDR5) con sede en Hefei, fundado en 2016, que vende a servidores, celulares, PCs y autos inteligentes. Aparece en el screener por márgenes extraordinarios, caja neta y múltiplos aparentemente bajos (P/E forward ~8,5x), pero el perfil de datos es atípico y exige mucho escepticismo.",
    "precio_eval": 39.27,
-   "precio_actual": 39.299999,
-   "rend": 0.000764,
-   "rend_ref": -0.014662,
-   "exceso": 0.015425,
-   "dias": 3
+   "precio_actual": 39.77,
+   "rend": 0.012732,
+   "rend_ref": -0.045486,
+   "exceso": 0.058218,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1789,11 +1790,11 @@
    "valuacion": "Razonable",
    "resumen": "SK hynix es un fabricante surcoreano de memorias DRAM y NAND (incluye memoria para servidores/IA), con una capitalización de ~USD 450-500 mil millones al tipo de cambio actual (los datos la reportan en KRW: ~669 billones). Aparece en el screener por márgenes y retornos excepcionales combinados con múltiplos aparentemente muy bajos (P/E forward 2,3x; EV/EBITDA 3,6x).",
    "precio_eval": 1260000.0,
-   "precio_actual": 1253000.0,
-   "rend": -0.005556,
-   "rend_ref": -0.014662,
-   "exceso": 0.009106,
-   "dias": 3
+   "precio_actual": 1165000.0,
+   "rend": -0.075397,
+   "rend_ref": -0.045486,
+   "exceso": -0.029911,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1813,11 +1814,11 @@
    "valuacion": "Barata",
    "resumen": "PDD Holdings opera Pinduoduo (e-commerce chino) y Temu (marketplace global de bajo costo), y aparece en el screener por combinar rentabilidad alta (ROIC ~24%, margen operativo ~23%) con múltiplos muy bajos (P/E forward ~7x, FCF yield ~6,6%) y caja neta fuerte.",
    "precio_eval": 88.699997,
-   "precio_actual": 83.940002,
-   "rend": -0.053664,
-   "rend_ref": -0.014662,
-   "exceso": -0.039002,
-   "dias": 3
+   "precio_actual": 91.519997,
+   "rend": 0.031793,
+   "rend_ref": -0.045486,
+   "exceso": 0.077279,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1837,11 +1838,11 @@
    "valuacion": "Razonable",
    "resumen": "Micron es uno de los tres grandes fabricantes mundiales de memoria DRAM y NAND (incluida HBM para IA), con foco en centros de datos, móviles y automotriz. Aparece en el screener porque combina métricas de calidad extremas (ROIC ~60%, margen operativo ~75%) con múltiplos aparentemente muy bajos (P/E forward ~3,4x).",
    "precio_eval": 731.580017,
-   "precio_actual": 727.080017,
-   "rend": -0.006151,
-   "rend_ref": -0.014662,
-   "exceso": 0.00851,
-   "dias": 3
+   "precio_actual": 756.75,
+   "rend": 0.034405,
+   "rend_ref": -0.045486,
+   "exceso": 0.079891,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1860,12 +1861,12 @@
    "veredicto": "Candidata para el satélite",
    "valuacion": "Razonable",
    "resumen": "Booking Holdings opera Booking.com, Priceline y Agoda, una de las mayores plataformas de reservas online de alojamiento y viajes del mundo. Aparece en el screener por su combinación de calidad excepcional (ROIC ~51%, margen operativo ~33%, FCF positivo todos los años) y múltiplos moderados (P/E forward ~12x, FCF yield ~6,8%).",
-   "precio_eval": 150.779999,
-   "precio_actual": 150.5,
-   "rend": -0.001857,
-   "rend_ref": -0.014662,
-   "exceso": 0.012805,
-   "dias": 3
+   "precio_eval": 150.362213,
+   "precio_actual": 155.470001,
+   "rend": 0.03397,
+   "rend_ref": -0.045486,
+   "exceso": 0.079456,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1885,11 +1886,11 @@
    "valuacion": "Razonable",
    "resumen": "NVIDIA diseña GPUs y plataformas de cómputo y redes que son la base de la infraestructura de IA en centros de datos, además de gaming, workstations y automotriz. Aparece en el screener por rentabilidad extraordinaria (ROIC ~73%, márgenes operativos ~66%) combinada con múltiplos que, sobre ganancias actuales, resultan moderados (P/E forward ~9,2x, PEG ~0,15).",
    "precio_eval": 156.419998,
-   "precio_actual": 138.809998,
-   "rend": -0.112582,
-   "rend_ref": -0.014662,
-   "exceso": -0.09792,
-   "dias": 3
+   "precio_actual": 127.529999,
+   "rend": -0.184695,
+   "rend_ref": -0.045486,
+   "exceso": -0.139209,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1909,11 +1910,11 @@
    "valuacion": "Barata",
    "resumen": "CNOOC es la petrolera offshore estatal china: explora y produce crudo y gas, sobre todo en los mares de Bohai y del Sur de China, con activos en Guyana, Brasil y otras regiones. Aparece en el screener por su valuación muy deprimida (P/E ~6, EV/EBITDA ~2,7, FCF yield ~9,7%) combinada con márgenes y retornos de capital altos.",
    "precio_eval": 21.440001,
-   "precio_actual": 21.139999,
-   "rend": -0.013993,
-   "rend_ref": -0.014662,
-   "exceso": 0.000669,
-   "dias": 3
+   "precio_actual": 21.040001,
+   "rend": -0.018657,
+   "rend_ref": -0.045486,
+   "exceso": 0.026829,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1933,11 +1934,11 @@
    "valuacion": "Razonable",
    "resumen": "Siemens Energy es una empresa alemana de tecnología energética (turbinas de gas y vapor, redes de alta tensión, transformadores y eólica vía Siemens Gamesa). Aparece en el screener por un ROIC/ROE muy altos, caja neta, FCF positivo todos los años y múltiplos forward que lucen bajos frente al crecimiento reciente.",
    "precio_eval": 127.940002,
-   "precio_actual": 129.339996,
-   "rend": 0.010943,
-   "rend_ref": -0.014662,
-   "exceso": 0.025604,
-   "dias": 3
+   "precio_actual": 122.599998,
+   "rend": -0.041738,
+   "rend_ref": -0.045486,
+   "exceso": 0.003748,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1957,11 +1958,11 @@
    "valuacion": "Barata",
    "resumen": "CATL es el mayor fabricante mundial de baterías para vehículos eléctricos y almacenamiento de energía (LFP, ternarias, sodio-ion), con base en China. Aparece en el screener por combinar buena rentabilidad (ROIC ~18%, ROE ~24%), caja neta y múltiplos bajos (P/E forward ~9,6x, EV/EBITDA ~6,5x).",
    "precio_eval": 220.0,
-   "precio_actual": 205.020004,
-   "rend": -0.068091,
-   "rend_ref": -0.014662,
-   "exceso": -0.053429,
-   "dias": 3
+   "precio_actual": 206.339996,
+   "rend": -0.062091,
+   "rend_ref": -0.045486,
+   "exceso": -0.016605,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -1980,12 +1981,12 @@
    "veredicto": "Candidata para el satélite",
    "valuacion": "Razonable",
    "resumen": "TSMC es la mayor fundición de semiconductores del mundo: fabrica chips por encargo para terceros (diseñadores de procesadores, GPUs, smartphones). Aparece en el screener por su calidad excepcional (ROIC ~27%, margen operativo ~58%, caja neta, FCF positivo y consistente) combinada con una valuación forward razonable (P/E ~15,6x, PEG ~0,58).",
-   "precio_eval": 378.320007,
-   "precio_actual": 358.410004,
-   "rend": -0.052627,
-   "rend_ref": -0.014662,
-   "exceso": -0.037966,
-   "dias": 3
+   "precio_eval": 377.145477,
+   "precio_actual": 330.970001,
+   "rend": -0.122434,
+   "rend_ref": -0.045486,
+   "exceso": -0.076948,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2005,11 +2006,11 @@
    "valuacion": "Razonable",
    "resumen": "Novo Nordisk es la farmacéutica danesa líder en diabetes y obesidad (insulinas, semaglutida), con márgenes y retornos sobre el capital excepcionales. Aparece en el screener por su calidad muy alta (ROIC 33%, margen operativo 51%) combinada con un múltiplo bajo (P/E ~10-12x) tras caer cerca de 36% desde su máximo de 52 semanas.",
    "precio_eval": 40.779999,
-   "precio_actual": 41.23,
-   "rend": 0.011035,
-   "rend_ref": -0.014662,
-   "exceso": 0.025696,
-   "dias": 3
+   "precio_actual": 40.669998,
+   "rend": -0.002697,
+   "rend_ref": -0.045486,
+   "exceso": 0.042789,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2029,11 +2030,11 @@
    "valuacion": "Cara",
    "resumen": "Rolls-Royce diseña y mantiene motores y sistemas de potencia críticos en tres segmentos: Aeroespacial Civil (motores de fuselaje ancho y servicios posventa), Defensa (motores militares, navales y plantas nucleares para submarinos) y Power Systems. Aparece en el screener por métricas de rentabilidad muy altas (ROIC y ROE sobre 100%), caja neta y flujo de caja libre consistente.",
    "precio_eval": 1344.800049,
-   "precio_actual": 1406.199951,
-   "rend": 0.045657,
-   "rend_ref": -0.014662,
-   "exceso": 0.060319,
-   "dias": 3
+   "precio_actual": 1424.599976,
+   "rend": 0.05934,
+   "rend_ref": -0.045486,
+   "exceso": 0.104826,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2053,11 +2054,11 @@
    "valuacion": "Barata",
    "resumen": "Samsung Electronics es un conglomerado surcoreano de electrónica de consumo, celulares, electrodomésticos y semiconductores (memoria, foundry), además de Harman y pantallas. Aparece en el screener por múltiplos de valor extremadamente bajos (P/E forward ~2,5, EV/EBITDA ~3,3) con márgenes y ROE que lucen muy altos, pero esos números parecen reflejar un momento pico del ciclo de memorias y no una rentabilidad normalizada.",
    "precio_eval": 193200.0,
-   "precio_actual": 188800.0,
-   "rend": -0.022774,
-   "rend_ref": -0.014662,
-   "exceso": -0.008113,
-   "dias": 3
+   "precio_actual": 175900.0,
+   "rend": -0.089545,
+   "rend_ref": -0.045486,
+   "exceso": -0.044058,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2077,11 +2078,11 @@
    "valuacion": "Razonable",
    "resumen": "Southern Copper es uno de los mayores productores integrados de cobre del mundo (minería, fundición y refinación), con operaciones en Perú y México. Aparece en el screener por su rentabilidad extraordinaria (ROIC 25,6%, margen operativo ~59%), deuda prácticamente nula y flujo de caja positivo todos los años analizados.",
    "precio_eval": 148.779999,
-   "precio_actual": 152.710007,
-   "rend": 0.026415,
-   "rend_ref": -0.014662,
-   "exceso": 0.041076,
-   "dias": 3
+   "precio_actual": 143.75,
+   "rend": -0.033808,
+   "rend_ref": -0.045486,
+   "exceso": 0.011678,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2101,11 +2102,11 @@
    "valuacion": "Razonable",
    "resumen": "Western Digital fabrica discos rígidos (HDD) y soluciones de almacenamiento, hoy muy demandados por centros de datos y por la expansión de IA. Aparece en el screener por métricas de rentabilidad extraordinarias (ROIC ~96%, margen operativo ~41%), deuda neta prácticamente nula y múltiplos de ganancias bajos (P/E forward ~8).",
    "precio_eval": 337.041046,
-   "precio_actual": 315.640015,
-   "rend": -0.063497,
-   "rend_ref": -0.014662,
-   "exceso": -0.048835,
-   "dias": 3
+   "precio_actual": 303.890015,
+   "rend": -0.098359,
+   "rend_ref": -0.045486,
+   "exceso": -0.052873,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2125,11 +2126,11 @@
    "valuacion": "Razonable",
    "resumen": "Seagate fabrica discos rígidos (HDD) y almacenamiento de datos, con foco en clientes hyperscale/cloud y empresas. Aparece en el screener por su ROIC (~60%), márgenes muy altos para un fabricante de hardware, deuda baja y un P/E forward de ~8,8x.",
    "precio_eval": 593.650024,
-   "precio_actual": 543.119995,
-   "rend": -0.085118,
-   "rend_ref": -0.014662,
-   "exceso": -0.070456,
-   "dias": 3
+   "precio_actual": 509.540009,
+   "rend": -0.141683,
+   "rend_ref": -0.045486,
+   "exceso": -0.096197,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2149,11 +2150,11 @@
    "valuacion": "Razonable",
    "resumen": "Kweichow Moutai produce y vende baijiu premium (marca Moutai) y otros licores en China, con márgenes y retornos sobre el capital excepcionales. Aparece en el screener por la combinación de ROIC ~35%, margen operativo ~65%, caja neta y un P/E forward de ~20x, bajo para su historial.",
    "precio_eval": 1481.060059,
-   "precio_actual": 1513.0,
-   "rend": 0.021566,
-   "rend_ref": -0.014662,
-   "exceso": 0.036227,
-   "dias": 3
+   "precio_actual": 1542.0,
+   "rend": 0.041146,
+   "rend_ref": -0.045486,
+   "exceso": 0.086632,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2173,11 +2174,11 @@
    "valuacion": "Razonable",
    "resumen": "Investor AB es la holding de la familia Wallenberg: tiene participaciones de control o influyentes en compañías industriales y de salud suecas de primer nivel (según la descripción, también opera como private equity). Aparece en el screener por su ROIC/ROE de ~21%, márgenes altísimos (típicos de una holding que contabiliza ganancias de inversión) y un P/E trailing de ~5.9x.",
    "precio_eval": 414.350006,
-   "precio_actual": 418.049988,
-   "rend": 0.00893,
-   "rend_ref": -0.014662,
-   "exceso": 0.023591,
-   "dias": 3
+   "precio_actual": 406.399994,
+   "rend": -0.019187,
+   "rend_ref": -0.045486,
+   "exceso": 0.026299,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2197,11 +2198,11 @@
    "valuacion": "Razonable",
    "resumen": "Altria es el mayor fabricante de cigarrillos de EE.UU. (Marlboro) con presencia en tabaco oral, pouches de nicotina (on!) y vapeo (NJOY). Aparece en el screener por su rentabilidad extrema (ROIC ~35%, margen operativo ~61%), FCF consistente y múltiplos bajos (P/E forward ~12,9x, FCF yield ~5,6%).",
    "precio_eval": 75.639999,
-   "precio_actual": 79.279999,
-   "rend": 0.048123,
-   "rend_ref": -0.014662,
-   "exceso": 0.062784,
-   "dias": 3
+   "precio_actual": 75.410004,
+   "rend": -0.003041,
+   "rend_ref": -0.045486,
+   "exceso": 0.042445,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2221,11 +2222,11 @@
    "valuacion": "Razonable",
    "resumen": "BHP es una de las mayores mineras diversificadas del mundo, con negocios de mineral de hierro, cobre y carbón siderúrgico. Aparece en el screener por su alto retorno sobre el capital (ROIC ~24%), márgenes operativos muy altos, deuda casi nula y una valuación que no luce exigente (EV/EBITDA ~6,7x, P/E forward ~14,6x).",
    "precio_eval": 73.940002,
-   "precio_actual": 76.160004,
-   "rend": 0.030024,
-   "rend_ref": -0.014662,
-   "exceso": 0.044686,
-   "dias": 3
+   "precio_actual": 73.93,
+   "rend": -0.000135,
+   "rend_ref": -0.045486,
+   "exceso": 0.045351,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2245,11 +2246,11 @@
    "valuacion": "Barata",
    "resumen": "Tencent es un conglomerado chino de internet: mensajería y redes sociales (WeChat), videojuegos, contenido digital, publicidad, fintech y servicios cloud/empresariales. Aparece en el screener por combinar márgenes altos, FCF consistente, deuda casi nula y múltiplos bajos (P/E forward ~10).",
    "precio_eval": 44.66,
-   "precio_actual": 42.799999,
-   "rend": -0.041648,
-   "rend_ref": -0.014662,
-   "exceso": -0.026986,
-   "dias": 3
+   "precio_actual": 44.77,
+   "rend": 0.002463,
+   "rend_ref": -0.045486,
+   "exceso": 0.047949,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2269,11 +2270,11 @@
    "valuacion": "Razonable",
    "resumen": "Netflix es la mayor plataforma de streaming de video del mundo (series, películas, juegos y contenido en vivo), con un negocio de suscripción global. Aparece en el screener por combinar retornos sobre capital muy altos (ROIC ~28%) con múltiplos que hoy resultan moderados (P/E forward ~16, FCF yield ~10%).",
    "precio_eval": 61.02,
-   "precio_actual": 57.98,
-   "rend": -0.04982,
-   "rend_ref": -0.014662,
-   "exceso": -0.035158,
-   "dias": 3
+   "precio_actual": 61.889999,
+   "rend": 0.014258,
+   "rend_ref": -0.045486,
+   "exceso": 0.059744,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2293,11 +2294,11 @@
    "valuacion": "Razonable",
    "resumen": "AppLovin ofrece una plataforma de publicidad con IA (Axon, MAX, Adjust, Wurl), con foco histórico en publicidad dentro de apps móviles. Aparece en el screener por métricas de calidad extraordinarias (ROIC ~64%, margen operativo ~78%, deuda neta casi nula) combinadas con un múltiplo forward de ~19,6x que luce razonable frente a su crecimiento.",
    "precio_eval": 427.820007,
-   "precio_actual": 387.48999,
-   "rend": -0.094269,
-   "rend_ref": -0.014662,
-   "exceso": -0.079607,
-   "dias": 3
+   "precio_actual": 448.529999,
+   "rend": 0.048408,
+   "rend_ref": -0.045486,
+   "exceso": 0.093894,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2317,11 +2318,11 @@
    "valuacion": "Razonable",
    "resumen": "ASML es el proveedor prácticamente exclusivo de litografía EUV, la máquina clave para fabricar los chips más avanzados del mundo. Aparece en el screener por su combinación de retornos sobre capital excepcionales (ROIC ~40%), márgenes altos, caja neta y un múltiplo forward que no es extremo para su calidad.",
    "precio_eval": 1332.5,
-   "precio_actual": 1323.349976,
-   "rend": -0.006867,
-   "rend_ref": -0.014662,
-   "exceso": 0.007795,
-   "dias": 3
+   "precio_actual": 1313.109985,
+   "rend": -0.014552,
+   "rend_ref": -0.045486,
+   "exceso": 0.030934,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2341,11 +2342,11 @@
    "valuacion": "Cara",
    "resumen": "Safran es un proveedor francés de motores (junto a GE, vía CFM), equipamiento, interiores y defensa para aviación comercial y militar. Aparece en el screener por su ROIC muy alto (~38%), caja neta, FCF positivo de forma consistente y un score de calidad sólido, aunque con valor apenas intermedio.",
    "precio_eval": 304.0,
-   "precio_actual": 310.0,
-   "rend": 0.019737,
-   "rend_ref": -0.014662,
-   "exceso": 0.034398,
-   "dias": 3
+   "precio_actual": 325.399994,
+   "rend": 0.070395,
+   "rend_ref": -0.045486,
+   "exceso": 0.115881,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2365,11 +2366,11 @@
    "valuacion": "Barata",
    "resumen": "UniCredit es un banco comercial paneuropeo (Italia, Alemania, Europa Central y del Este) con banca minorista, privada y corporativa. Aparece en el screener por su combinación de múltiplos bajos (P/E forward ~8,7x) y rentabilidad alta (ROE ~16%), con score de valor muy fuerte y calidad media.",
    "precio_eval": 78.019997,
-   "precio_actual": 77.809998,
-   "rend": -0.002692,
-   "rend_ref": -0.014662,
-   "exceso": 0.01197,
-   "dias": 3
+   "precio_actual": 77.690002,
+   "rend": -0.00423,
+   "rend_ref": -0.045486,
+   "exceso": 0.041256,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2389,11 +2390,11 @@
    "valuacion": "Cara",
    "resumen": "Hermès es la casa francesa de lujo ultra-premium (cuero, prêt-à-porter, seda, perfumería, relojes), con un modelo de escasez controlada y fuerte poder de fijación de precios. Aparece en el screener por su calidad excepcional (ROIC 24%, margen operativo 42%, caja neta, FCF positivo todos los años), aunque su score de valor es flojo (44/100).",
    "precio_eval": 1279.5,
-   "precio_actual": 1301.0,
-   "rend": 0.016803,
-   "rend_ref": -0.014662,
-   "exceso": 0.031465,
-   "dias": 3
+   "precio_actual": 1230.0,
+   "rend": -0.038687,
+   "rend_ref": -0.045486,
+   "exceso": 0.006799,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2413,11 +2414,11 @@
    "valuacion": "Cara",
    "resumen": "Advantest es una japonesa líder en equipos de testeo automatizado de semiconductores (SoC, memoria, SSD, burn-in) y herramientas de metrología. Aparece en el screener por su calidad excepcional (ROIC ~47%, márgenes operativos de 50%, caja neta y FCF consistente), aunque su score de valor es bajo por el múltiplo.",
    "precio_eval": 28060.0,
-   "precio_actual": 27950.0,
-   "rend": -0.00392,
-   "rend_ref": -0.014662,
-   "exceso": 0.010741,
-   "dias": 3
+   "precio_actual": 25500.0,
+   "rend": -0.091233,
+   "rend_ref": -0.045486,
+   "exceso": -0.045747,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2437,11 +2438,11 @@
    "valuacion": "Razonable",
    "resumen": "Meta es la dueña de Facebook, Instagram, WhatsApp y Messenger (Family of Apps) más el segmento de hardware/VR y gafas con IA (Reality Labs), y monetiza sobre todo con publicidad digital. Aparece en el screener por combinar rentabilidad muy alta (ROIC 22%, margen operativo 38%) con múltiplos moderados (P/E forward ~17.8) y casi sin deuda neta.",
    "precio_eval": 647.969971,
-   "precio_actual": 625.700012,
-   "rend": -0.034369,
-   "rend_ref": -0.014662,
-   "exceso": -0.019707,
-   "dias": 3
+   "precio_actual": 687.340027,
+   "rend": 0.060759,
+   "rend_ref": -0.045486,
+   "exceso": 0.106245,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2461,11 +2462,11 @@
    "valuacion": "Barata",
    "resumen": "TotalEnergies es una petrolera integrada francesa (upstream, GNL, refinación, marketing y un brazo creciente de electricidad/renovables) con ~USD 189 mil M de capitalización. Aparece en el screener por su valuación muy baja (P/E forward ~7, EV/EBITDA 4,5, FCF yield 7,4%) combinada con balance sólido y FCF positivo todos los años.",
    "precio_eval": 87.830002,
-   "precio_actual": 87.419998,
-   "rend": -0.004668,
-   "rend_ref": -0.014662,
-   "exceso": 0.009993,
-   "dias": 3
+   "precio_actual": 81.839996,
+   "rend": -0.0682,
+   "rend_ref": -0.045486,
+   "exceso": -0.022714,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2485,11 +2486,11 @@
    "valuacion": "Razonable",
    "resumen": "Interactive Brokers es un bróker electrónico automatizado global (acciones, opciones, futuros, FX, bonos, cripto) con servicios de custodia, margin lending y prime brokerage. Aparece en el screener por su alta rentabilidad sobre capital (ROIC/ROE ~24%), fuerte crecimiento y FCF consistente, aunque con puntaje de valor mediocre.",
    "precio_eval": 76.0,
-   "precio_actual": 75.040001,
-   "rend": -0.012632,
-   "rend_ref": -0.014662,
-   "exceso": 0.00203,
-   "dias": 3
+   "precio_actual": 77.120003,
+   "rend": 0.014737,
+   "rend_ref": -0.045486,
+   "exceso": 0.060223,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2509,11 +2510,11 @@
    "valuacion": "Barata",
    "resumen": "Salesforce es el líder en software de CRM para empresas y hoy empuja su plataforma de agentes de IA (Agentforce) sobre una base enorme de clientes. Aparece en el screener por su valuación deprimida (P/E forward ~12, FCF yield ~11%) combinada con márgenes altos y generación de caja consistente.",
    "precio_eval": 194.490005,
-   "precio_actual": 180.229996,
-   "rend": -0.07332,
-   "rend_ref": -0.014662,
-   "exceso": -0.058658,
-   "dias": 3
+   "precio_actual": 164.550003,
+   "rend": -0.153941,
+   "rend_ref": -0.045486,
+   "exceso": -0.108455,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2533,11 +2534,11 @@
    "valuacion": "Razonable",
    "resumen": "Philip Morris International es una tabacalera global que está migrando de cigarrillos hacia productos sin humo (IQOS, ZYN, VEEV). Aparece en el screener por su ROIC (~32%), márgenes operativos de ~42%, FCF consistente y una valuación que el score considera moderada.",
    "precio_eval": 179.740005,
-   "precio_actual": 190.619995,
-   "rend": 0.060532,
-   "rend_ref": -0.014662,
-   "exceso": 0.075193,
-   "dias": 3
+   "precio_actual": 179.460007,
+   "rend": -0.001558,
+   "rend_ref": -0.045486,
+   "exceso": 0.043928,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2557,11 +2558,11 @@
    "valuacion": "Razonable",
    "resumen": "Lam Research fabrica equipos de deposición y grabado (etch) que usan las fábricas de chips para producir semiconductores, con fuerte exposición a memoria (NAND/DRAM) y lógica avanzada. Aparece en el screener por su rentabilidad excepcional (ROIC ~46%, margen operativo ~37%), caja neta y FCF positivo todos los años, con un P/E forward razonable (~16x).",
    "precio_eval": 206.809998,
-   "precio_actual": 196.5,
-   "rend": -0.049853,
-   "rend_ref": -0.014662,
-   "exceso": -0.035191,
-   "dias": 3
+   "precio_actual": 182.149994,
+   "rend": -0.11924,
+   "rend_ref": -0.045486,
+   "exceso": -0.073754,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2581,11 +2582,11 @@
    "valuacion": "Cara",
    "resumen": "Keyence fabrica sensores, sistemas de visión artificial e instrumentos de medición para automatización industrial, con márgenes excepcionales (bruto ~85%, operativo ~54%) y caja neta. Aparece en el screener por su calidad operativa y su balance, aunque el componente de valor es mediocre (score_valor 53 vs. calidad 66).",
    "precio_eval": 15165.0,
-   "precio_actual": 15400.0,
-   "rend": 0.015496,
-   "rend_ref": -0.014662,
-   "exceso": 0.030158,
-   "dias": 3
+   "precio_actual": 14700.0,
+   "rend": -0.030663,
+   "rend_ref": -0.045486,
+   "exceso": 0.014823,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2605,11 +2606,11 @@
    "valuacion": "Barata",
    "resumen": "BBVA es un banco universal español con fuerte presencia en México, Turquía y Sudamérica, además de España y EE.UU. Aparece en el screener por rentabilidad alta (ROE ~20%), múltiplos bajos (P/E forward ~9,1x, PEG 0,67) y dividendo elevado.",
    "precio_eval": 24.120001,
-   "precio_actual": 23.52,
-   "rend": -0.024876,
-   "rend_ref": -0.014662,
-   "exceso": -0.010214,
-   "dias": 3
+   "precio_actual": 22.709999,
+   "rend": -0.058458,
+   "rend_ref": -0.045486,
+   "exceso": -0.012972,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2629,11 +2630,11 @@
    "valuacion": "Barata",
    "resumen": "China Merchants Bank es uno de los mayores bancos comerciales de China, con fuerte foco en banca minorista y de patrimonios (retail finance) además de banca mayorista. Aparece en el screener por su valuación muy baja (P/E ~7-8x, P/B ~0,95), rentabilidad sobre el capital de dos dígitos y dividendo de ~4,4%.",
    "precio_eval": 52.450001,
-   "precio_actual": 51.400002,
-   "rend": -0.020019,
-   "rend_ref": -0.014662,
-   "exceso": -0.005358,
-   "dias": 3
+   "precio_actual": 51.849998,
+   "rend": -0.01144,
+   "rend_ref": -0.045486,
+   "exceso": 0.034047,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2653,11 +2654,11 @@
    "valuacion": "Barata",
    "resumen": "Mizuho es uno de los tres megabancos de Japón (banca corporativa, de inversión, fiduciaria y de mercado de capitales, con presencia en Américas, Europa y Asia). Aparece en el screener por su valuación baja (P/E forward ~7, PEG ~0,9) combinada con una rentabilidad aceptable (ROE ~13%) y un crecimiento fuerte de ganancias.",
    "precio_eval": 10.18,
-   "precio_actual": 9.99,
-   "rend": -0.018664,
-   "rend_ref": -0.014662,
-   "exceso": -0.004003,
-   "dias": 3
+   "precio_actual": 9.12,
+   "rend": -0.104126,
+   "rend_ref": -0.045486,
+   "exceso": -0.05864,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2677,11 +2678,11 @@
    "valuacion": "Barata",
    "resumen": "HSBC es uno de los mayores bancos del mundo, con fuerte presencia en Hong Kong, Reino Unido y banca corporativa/comercio internacional entre Asia, Europa y Medio Oriente. Aparece en el screener por múltiplos bajos (P/E forward ~8,8x, PEG 0,71), rentabilidad alta sobre capital (ROE ~14%) y crecimiento de ganancias fuerte.",
    "precio_eval": 83.32,
-   "precio_actual": 82.980003,
-   "rend": -0.004081,
-   "rend_ref": -0.014662,
-   "exceso": 0.010581,
-   "dias": 3
+   "precio_actual": 78.449997,
+   "rend": -0.058449,
+   "rend_ref": -0.045486,
+   "exceso": -0.012963,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2701,11 +2702,11 @@
    "valuacion": "Razonable",
    "resumen": "Microsoft es un gigante de software e infraestructura cloud (Azure, Microsoft 365, Windows, gaming) con márgenes y retornos sobre capital excepcionales. Aparece en el screener por su calidad muy alta (ROIC ~28%, margen operativo 47%, deuda casi nula) combinada con una valuación que ya no es exigente (P/E forward ~20) tras caer ~13% desde su máximo de 52 semanas.",
    "precio_eval": 475.459991,
-   "precio_actual": 450.0,
-   "rend": -0.053548,
-   "rend_ref": -0.014662,
-   "exceso": -0.038887,
-   "dias": 3
+   "precio_actual": 439.910004,
+   "rend": -0.07477,
+   "rend_ref": -0.045486,
+   "exceso": -0.029284,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2725,11 +2726,11 @@
    "valuacion": "Barata",
    "resumen": "Rio Tinto es una de las mayores mineras diversificadas del mundo, con negocios en mineral de hierro (Australia), aluminio/litio y cobre. Aparece en el screener por su valuación muy baja (P/E ~10, EV/EBITDA ~6,3), balance sólido y márgenes altos, aunque con calidad intermedia por un ROIC de ~14%.",
    "precio_eval": 77.779999,
-   "precio_actual": 80.269997,
-   "rend": 0.032013,
-   "rend_ref": -0.014662,
-   "exceso": 0.046675,
-   "dias": 3
+   "precio_actual": 79.059998,
+   "rend": 0.016457,
+   "rend_ref": -0.045486,
+   "exceso": 0.061943,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2749,11 +2750,11 @@
    "valuacion": "Cara",
    "resumen": "Schneider Electric es una multinacional francesa de gestión de energía y automatización industrial (baja y media tensión, UPS, refrigeración de data centers, software de gestión de edificios). Aparece en el screener por su combinación de márgenes sólidos, FCF consistente y una valuación que el score considera razonable (valor 68 vs calidad 51).",
    "precio_eval": 230.199997,
-   "precio_actual": 231.300003,
-   "rend": 0.004778,
-   "rend_ref": -0.014662,
-   "exceso": 0.01944,
-   "dias": 3
+   "precio_actual": 226.0,
+   "rend": -0.018245,
+   "rend_ref": -0.045486,
+   "exceso": 0.027241,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2773,11 +2774,11 @@
    "valuacion": "Cara",
    "resumen": "Broadcom diseña semiconductores (redes, conectividad, silicio a medida para centros de datos) y suma un negocio de software de infraestructura. Entra al screener por márgenes excepcionales (bruto 75%, operativo 49%), FCF positivo en todos los períodos medidos, deuda baja (0,68x EBITDA) y un PE forward de ~17x que luce moderado para su crecimiento.",
    "precio_eval": 341.859985,
-   "precio_actual": 317.179993,
-   "rend": -0.072193,
-   "rend_ref": -0.014662,
-   "exceso": -0.057532,
-   "dias": 3
+   "precio_actual": 350.799988,
+   "rend": 0.026151,
+   "rend_ref": -0.045486,
+   "exceso": 0.071637,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2797,11 +2798,11 @@
    "valuacion": "Razonable",
    "resumen": "Bharti Airtel es la segunda operadora de telecomunicaciones de India (móvil, banda ancha hogareña, TV digital, torres y negocio empresarial) con fuerte presencia en África vía mobile money y telefonía. Aparece en el screener por combinar márgenes operativos altos (~33%), FCF positivo en todos los períodos medidos, ROIC de ~17% y crecimiento de ventas y ganancias de doble dígito.",
    "precio_eval": 2097.399902,
-   "precio_actual": 2049.0,
-   "rend": -0.023076,
-   "rend_ref": -0.014662,
-   "exceso": -0.008415,
-   "dias": 3
+   "precio_actual": 2024.0,
+   "rend": -0.034996,
+   "rend_ref": -0.045486,
+   "exceso": 0.01049,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2821,11 +2822,11 @@
    "valuacion": "Barata",
    "resumen": "Deutsche Telekom es el mayor operador de telecomunicaciones de Europa, con red fija y móvil en Alemania y Europa y, vía T-Mobile US, una fuerte presencia en Estados Unidos. Aparece en el screener por un puntaje de valor muy alto (múltiplos bajos, FCF yield elevado) con calidad operativa aceptable y flujo de caja consistente.",
    "precio_eval": 27.360001,
-   "precio_actual": 27.42,
-   "rend": 0.002193,
-   "rend_ref": -0.014662,
-   "exceso": 0.016854,
-   "dias": 3
+   "precio_actual": 26.959999,
+   "rend": -0.01462,
+   "rend_ref": -0.045486,
+   "exceso": 0.030866,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2845,11 +2846,11 @@
    "valuacion": "Razonable",
    "resumen": "Novartis es una farmacéutica suiza global, hoy enfocada en medicamentos innovadores (Entresto, Cosentyx, Kisqali, entre otros). Aparece en el screener por márgenes muy altos, retornos sobre capital sólidos, flujo de caja consistente, deuda moderada y una valuación forward razonable.",
    "precio_eval": 148.809998,
-   "precio_actual": 156.410004,
-   "rend": 0.051072,
-   "rend_ref": -0.014662,
-   "exceso": 0.065733,
-   "dias": 3
+   "precio_actual": 151.710007,
+   "rend": 0.019488,
+   "rend_ref": -0.045486,
+   "exceso": 0.064974,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2868,12 +2869,12 @@
    "veredicto": "Candidata para el satélite",
    "valuacion": "Razonable",
    "resumen": "Alphabet es el conglomerado detrás de Google Search, YouTube, Android y Google Cloud, con una posición dominante en publicidad digital y un negocio de nube en expansión. Aparece en el screener por su calidad (ROIC ~29%, márgenes operativos de 33%, caja neta) con una valuación que, sin ser regalada, es razonable para una compañía de ese perfil.",
-   "precio_eval": 296.600006,
-   "precio_actual": 281.75,
-   "rend": -0.050067,
-   "rend_ref": -0.014662,
-   "exceso": -0.035406,
-   "dias": 3
+   "precio_eval": 296.368408,
+   "precio_actual": 264.799988,
+   "rend": -0.106517,
+   "rend_ref": -0.045486,
+   "exceso": -0.061031,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2893,11 +2894,11 @@
    "valuacion": "Razonable",
    "resumen": "Schwab es una de las mayores plataformas de brokerage, gestión patrimonial y custodia de EE.UU., con un modelo que combina comisiones, margen financiero (net interest) y activos de clientes. Aparece en el screener por márgenes muy altos, ROE/ROIC de ~21%, crecimiento de ganancias fuerte y múltiplos moderados (P/E forward ~12).",
    "precio_eval": 93.5,
-   "precio_actual": 89.889999,
-   "rend": -0.03861,
-   "rend_ref": -0.014662,
-   "exceso": -0.023948,
-   "dias": 3
+   "precio_actual": 90.360001,
+   "rend": -0.033583,
+   "rend_ref": -0.045486,
+   "exceso": 0.011903,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2917,11 +2918,11 @@
    "valuacion": "Razonable",
    "resumen": "Applied Materials fabrica equipos, servicios y software para producir semiconductores (deposición, grabado, inspección, empaquetado), con un negocio de servicios (AGS) que aporta ingresos recurrentes. Aparece en el screener por su altísimo retorno sobre el capital (ROIC ~43%), márgenes sólidos, caja neta y un P/E forward bajo (~13x) frente a su historia reciente.",
    "precio_eval": 345.559998,
-   "precio_actual": 321.600006,
-   "rend": -0.069337,
-   "rend_ref": -0.014662,
-   "exceso": -0.054675,
-   "dias": 3
+   "precio_actual": 309.869995,
+   "rend": -0.103282,
+   "rend_ref": -0.045486,
+   "exceso": -0.057796,
+   "dias": 10
   },
   {
    "fecha": "2026-12-01",
@@ -2941,11 +2942,11 @@
    "valuacion": "Cara",
    "resumen": "Inditex es el mayor retailer de indumentaria del mundo (Zara, Pull&Bear, Massimo Dutti, Bershka, entre otras), con integración de diseño, logística y distribución. Aparece en el screener por su calidad excepcional (ROIC ~32%, margen operativo ~20%, caja neta, FCF positivo y consistente), no por precio: el componente de valor es mediocre.",
    "precio_eval": 57.700001,
-   "precio_actual": 59.66,
-   "rend": 0.033969,
-   "rend_ref": -0.014662,
-   "exceso": 0.04863,
-   "dias": 3
+   "precio_actual": 58.639999,
+   "rend": 0.016291,
+   "rend_ref": -0.045486,
+   "exceso": 0.061777,
+   "dias": 10
   },
   {
    "fecha": "2026-11-10",
@@ -2963,11 +2964,11 @@
    "score": 72.978732,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 119.647133,
-   "precio_actual": 114.43,
-   "rend": -0.043604,
-   "rend_ref": -0.029195,
-   "exceso": -0.014409,
-   "dias": 24
+   "precio_actual": 108.160004,
+   "rend": -0.096008,
+   "rend_ref": -0.059565,
+   "exceso": -0.036443,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -2985,11 +2986,11 @@
    "score": 66.136008,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 76.339996,
-   "precio_actual": 79.279999,
-   "rend": 0.038512,
-   "rend_ref": -0.029195,
-   "exceso": 0.067707,
-   "dias": 24
+   "precio_actual": 75.410004,
+   "rend": -0.012182,
+   "rend_ref": -0.059565,
+   "exceso": 0.047383,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3007,11 +3008,11 @@
    "score": 61.856418,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 9.93,
-   "precio_actual": 9.99,
-   "rend": 0.006042,
-   "rend_ref": -0.029195,
-   "exceso": 0.035237,
-   "dias": 24
+   "precio_actual": 9.12,
+   "rend": -0.081571,
+   "rend_ref": -0.059565,
+   "exceso": -0.022006,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3029,11 +3030,11 @@
    "score": 61.502711,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 641.390015,
-   "precio_actual": 625.700012,
-   "rend": -0.024462,
-   "rend_ref": -0.029195,
-   "exceso": 0.004733,
-   "dias": 24
+   "precio_actual": 687.340027,
+   "rend": 0.071641,
+   "rend_ref": -0.059565,
+   "exceso": 0.131206,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3051,11 +3052,11 @@
    "score": 59.976761,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 213.479996,
-   "precio_actual": 180.229996,
-   "rend": -0.155752,
-   "rend_ref": -0.029195,
-   "exceso": -0.126557,
-   "dias": 24
+   "precio_actual": 164.550003,
+   "rend": -0.229202,
+   "rend_ref": -0.059565,
+   "exceso": -0.169637,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3073,11 +3074,11 @@
    "score": 68.020501,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 395.51001,
-   "precio_actual": 387.48999,
-   "rend": -0.020278,
-   "rend_ref": -0.029195,
-   "exceso": 0.008917,
-   "dias": 24
+   "precio_actual": 448.529999,
+   "rend": 0.134055,
+   "rend_ref": -0.059565,
+   "exceso": 0.19362,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3094,12 +3095,12 @@
    "alerta_tesis": null,
    "score": 68.744939,
    "motivo": "Primera vez en el ciclo",
-   "precio_eval": 18.280001,
-   "precio_actual": 16.49,
-   "rend": -0.097921,
-   "rend_ref": -0.029195,
-   "exceso": -0.068726,
-   "dias": 24
+   "precio_eval": 17.823839,
+   "precio_actual": 15.56,
+   "rend": -0.127012,
+   "rend_ref": -0.059565,
+   "exceso": -0.067447,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3117,11 +3118,11 @@
    "score": 84.699758,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 107.498749,
-   "precio_actual": 102.459999,
-   "rend": -0.046873,
-   "rend_ref": -0.029195,
-   "exceso": -0.017678,
-   "dias": 24
+   "precio_actual": 85.589996,
+   "rend": -0.203805,
+   "rend_ref": -0.059565,
+   "exceso": -0.14424,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3139,11 +3140,11 @@
    "score": 74.063122,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 168.620499,
-   "precio_actual": 138.809998,
-   "rend": -0.17679,
-   "rend_ref": -0.029195,
-   "exceso": -0.147595,
-   "dias": 24
+   "precio_actual": 127.529999,
+   "rend": -0.243686,
+   "rend_ref": -0.059565,
+   "exceso": -0.184121,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3160,12 +3161,12 @@
    "alerta_tesis": null,
    "score": 73.049774,
    "motivo": "Primera vez en el ciclo",
-   "precio_eval": 396.480011,
-   "precio_actual": 358.410004,
-   "rend": -0.09602,
-   "rend_ref": -0.029195,
-   "exceso": -0.066825,
-   "dias": 24
+   "precio_eval": 395.249115,
+   "precio_actual": 330.970001,
+   "rend": -0.162629,
+   "rend_ref": -0.059565,
+   "exceso": -0.103064,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3183,11 +3184,11 @@
    "score": 71.432105,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 40.700001,
-   "precio_actual": 41.23,
-   "rend": 0.013022,
-   "rend_ref": -0.029195,
-   "exceso": 0.042217,
-   "dias": 24
+   "precio_actual": 40.669998,
+   "rend": -0.000737,
+   "rend_ref": -0.059565,
+   "exceso": 0.058828,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3205,11 +3206,11 @@
    "score": 81.99553,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 725.109985,
-   "precio_actual": 727.080017,
-   "rend": 0.002717,
-   "rend_ref": -0.029195,
-   "exceso": 0.031912,
-   "dias": 24
+   "precio_actual": 756.75,
+   "rend": 0.043635,
+   "rend_ref": -0.059565,
+   "exceso": 0.1032,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3227,11 +3228,11 @@
    "score": 71.001425,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 501.619995,
-   "precio_actual": 543.119995,
-   "rend": 0.082732,
-   "rend_ref": -0.029195,
-   "exceso": 0.111927,
-   "dias": 24
+   "precio_actual": 509.540009,
+   "rend": 0.015789,
+   "rend_ref": -0.059565,
+   "exceso": 0.075354,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3249,11 +3250,11 @@
    "score": 63.726024,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 195.03688,
-   "precio_actual": 177.089996,
-   "rend": -0.092018,
-   "rend_ref": -0.029195,
-   "exceso": -0.062823,
-   "dias": 24
+   "precio_actual": 169.669998,
+   "rend": -0.130062,
+   "rend_ref": -0.059565,
+   "exceso": -0.070497,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3271,11 +3272,11 @@
    "score": 62.46568,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 1507.849976,
-   "precio_actual": 1323.349976,
-   "rend": -0.12236,
-   "rend_ref": -0.029195,
-   "exceso": -0.093165,
-   "dias": 24
+   "precio_actual": 1313.109985,
+   "rend": -0.129151,
+   "rend_ref": -0.059565,
+   "exceso": -0.069586,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3293,11 +3294,11 @@
    "score": 61.598939,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 77.442772,
-   "precio_actual": 75.040001,
-   "rend": -0.031026,
-   "rend_ref": -0.029195,
-   "exceso": -0.001831,
-   "dias": 24
+   "precio_actual": 77.120003,
+   "rend": -0.004168,
+   "rend_ref": -0.059565,
+   "exceso": 0.055397,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3315,11 +3316,11 @@
    "score": 60.64329,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 170.360001,
-   "precio_actual": 152.710007,
-   "rend": -0.103604,
-   "rend_ref": -0.029195,
-   "exceso": -0.074409,
-   "dias": 24
+   "precio_actual": 143.75,
+   "rend": -0.156199,
+   "rend_ref": -0.059565,
+   "exceso": -0.096634,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3336,12 +3337,12 @@
    "alerta_tesis": null,
    "score": 80.993098,
    "motivo": "Primera vez en el ciclo",
-   "precio_eval": 159.259995,
-   "precio_actual": 150.5,
-   "rend": -0.055004,
-   "rend_ref": -0.029195,
-   "exceso": -0.025809,
-   "dias": 24
+   "precio_eval": 158.81871,
+   "precio_actual": 155.470001,
+   "rend": -0.021085,
+   "rend_ref": -0.059565,
+   "exceso": 0.03848,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3359,11 +3360,11 @@
    "score": 67.339883,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 63.259998,
-   "precio_actual": 57.98,
-   "rend": -0.083465,
-   "rend_ref": -0.029195,
-   "exceso": -0.05427,
-   "dias": 24
+   "precio_actual": 61.889999,
+   "rend": -0.021657,
+   "rend_ref": -0.059565,
+   "exceso": 0.037908,
+   "dias": 31
   },
   {
    "fecha": "2026-11-10",
@@ -3381,11 +3382,11 @@
    "score": 60.789038,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 222.035706,
-   "precio_actual": 196.5,
-   "rend": -0.115007,
-   "rend_ref": -0.029195,
-   "exceso": -0.085812,
-   "dias": 24
+   "precio_actual": 182.149994,
+   "rend": -0.179636,
+   "rend_ref": -0.059565,
+   "exceso": -0.120072,
+   "dias": 31
   },
   {
    "fecha": "2026-11-15",
@@ -3403,11 +3404,11 @@
    "score": 59.652109,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 63.43,
-   "precio_actual": 64.879997,
-   "rend": 0.02286,
-   "rend_ref": -0.034627,
-   "exceso": 0.057487,
-   "dias": 19
+   "precio_actual": 59.900002,
+   "rend": -0.055652,
+   "rend_ref": -0.064827,
+   "exceso": 0.009176,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3425,11 +3426,11 @@
    "score": 58.312201,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 168.080002,
-   "precio_actual": 174.919998,
-   "rend": 0.040695,
-   "rend_ref": -0.034627,
-   "exceso": 0.075322,
-   "dias": 19
+   "precio_actual": 166.229996,
+   "rend": -0.011007,
+   "rend_ref": -0.064827,
+   "exceso": 0.053821,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3447,11 +3448,11 @@
    "score": 59.795932,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 90.739998,
-   "precio_actual": 87.419998,
-   "rend": -0.036588,
-   "rend_ref": -0.034627,
-   "exceso": -0.001961,
-   "dias": 19
+   "precio_actual": 81.839996,
+   "rend": -0.098082,
+   "rend_ref": -0.064827,
+   "exceso": -0.033255,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3469,11 +3470,11 @@
    "score": 58.147152,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 25.92,
-   "precio_actual": 23.52,
-   "rend": -0.092593,
-   "rend_ref": -0.034627,
-   "exceso": -0.057965,
-   "dias": 19
+   "precio_actual": 22.709999,
+   "rend": -0.123843,
+   "rend_ref": -0.064827,
+   "exceso": -0.059015,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3491,11 +3492,11 @@
    "score": 72.978732,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 112.844925,
-   "precio_actual": 114.43,
-   "rend": 0.014046,
-   "rend_ref": -0.034627,
-   "exceso": 0.048674,
-   "dias": 19
+   "precio_actual": 108.160004,
+   "rend": -0.041516,
+   "rend_ref": -0.064827,
+   "exceso": 0.023311,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3513,11 +3514,11 @@
    "score": 59.976761,
    "motivo": "Seguimiento: zona de compra la semana pasada",
    "precio_eval": 217.839996,
-   "precio_actual": 180.229996,
-   "rend": -0.17265,
-   "rend_ref": -0.034627,
-   "exceso": -0.138022,
-   "dias": 19
+   "precio_actual": 164.550003,
+   "rend": -0.244629,
+   "rend_ref": -0.064827,
+   "exceso": -0.179802,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3535,11 +3536,11 @@
    "score": 68.020501,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 409.100006,
-   "precio_actual": 387.48999,
-   "rend": -0.052823,
-   "rend_ref": -0.034627,
-   "exceso": -0.018196,
-   "dias": 19
+   "precio_actual": 448.529999,
+   "rend": 0.096382,
+   "rend_ref": -0.064827,
+   "exceso": 0.16121,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3557,11 +3558,11 @@
    "score": 58.143951,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 48.369999,
-   "precio_actual": 53.77,
-   "rend": 0.111639,
-   "rend_ref": -0.034627,
-   "exceso": 0.146267,
-   "dias": 19
+   "precio_actual": 52.830002,
+   "rend": 0.092206,
+   "rend_ref": -0.064827,
+   "exceso": 0.157033,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3579,11 +3580,11 @@
    "score": 81.99553,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 778.309998,
-   "precio_actual": 727.080017,
-   "rend": -0.065822,
-   "rend_ref": -0.034627,
-   "exceso": -0.031195,
-   "dias": 19
+   "precio_actual": 756.75,
+   "rend": -0.027701,
+   "rend_ref": -0.064827,
+   "exceso": 0.037126,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3601,11 +3602,11 @@
    "score": 58.690292,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 79.489998,
-   "precio_actual": 76.160004,
-   "rend": -0.041892,
-   "rend_ref": -0.034627,
-   "exceso": -0.007264,
-   "dias": 19
+   "precio_actual": 73.93,
+   "rend": -0.069946,
+   "rend_ref": -0.064827,
+   "exceso": -0.005118,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3622,12 +3623,12 @@
    "alerta_tesis": null,
    "score": 73.049774,
    "motivo": "Rotación (último análisis 2026-11-10)",
-   "precio_eval": 398.730011,
-   "precio_actual": 358.410004,
-   "rend": -0.101121,
-   "rend_ref": -0.034627,
-   "exceso": -0.066494,
-   "dias": 19
+   "precio_eval": 397.492126,
+   "precio_actual": 330.970001,
+   "rend": -0.167355,
+   "rend_ref": -0.064827,
+   "exceso": -0.102527,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3645,11 +3646,11 @@
    "score": 71.001425,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 528.289978,
-   "precio_actual": 543.119995,
-   "rend": 0.028072,
-   "rend_ref": -0.034627,
-   "exceso": 0.062699,
-   "dias": 19
+   "precio_actual": 509.540009,
+   "rend": -0.035492,
+   "rend_ref": -0.064827,
+   "exceso": 0.029336,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3667,11 +3668,11 @@
    "score": 59.929488,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 92.980003,
-   "precio_actual": 89.889999,
-   "rend": -0.033233,
-   "rend_ref": -0.034627,
-   "exceso": 0.001394,
-   "dias": 19
+   "precio_actual": 90.360001,
+   "rend": -0.028178,
+   "rend_ref": -0.064827,
+   "exceso": 0.036649,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3689,11 +3690,11 @@
    "score": 71.432105,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 41.630001,
-   "precio_actual": 41.23,
-   "rend": -0.009608,
-   "rend_ref": -0.034627,
-   "exceso": 0.025019,
-   "dias": 19
+   "precio_actual": 40.669998,
+   "rend": -0.02306,
+   "rend_ref": -0.064827,
+   "exceso": 0.041767,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3710,12 +3711,12 @@
    "alerta_tesis": null,
    "score": 68.744939,
    "motivo": "Rotación (último análisis 2026-11-10)",
-   "precio_eval": 18.34,
-   "precio_actual": 16.49,
-   "rend": -0.100872,
-   "rend_ref": -0.034627,
-   "exceso": -0.066245,
-   "dias": 19
+   "precio_eval": 17.882341,
+   "precio_actual": 15.56,
+   "rend": -0.129868,
+   "rend_ref": -0.064827,
+   "exceso": -0.06504,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3733,11 +3734,11 @@
    "score": 59.773026,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 347.01001,
-   "precio_actual": 317.179993,
-   "rend": -0.085963,
-   "rend_ref": -0.034627,
-   "exceso": -0.051335,
-   "dias": 19
+   "precio_actual": 350.799988,
+   "rend": 0.010922,
+   "rend_ref": -0.064827,
+   "exceso": 0.075749,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3755,11 +3756,11 @@
    "score": 74.063122,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 162.590134,
-   "precio_actual": 138.809998,
-   "rend": -0.146258,
-   "rend_ref": -0.034627,
-   "exceso": -0.111631,
-   "dias": 19
+   "precio_actual": 127.529999,
+   "rend": -0.215635,
+   "rend_ref": -0.064827,
+   "exceso": -0.150808,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3777,11 +3778,11 @@
    "score": 58.18988,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 22.18,
-   "precio_actual": 22.9,
-   "rend": 0.032462,
-   "rend_ref": -0.034627,
-   "exceso": 0.067089,
-   "dias": 19
+   "precio_actual": 22.530001,
+   "rend": 0.01578,
+   "rend_ref": -0.064827,
+   "exceso": 0.080607,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3799,11 +3800,11 @@
    "score": 84.699758,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 110.626251,
-   "precio_actual": 102.459999,
-   "rend": -0.073818,
-   "rend_ref": -0.034627,
-   "exceso": -0.039191,
-   "dias": 19
+   "precio_actual": 85.589996,
+   "rend": -0.226314,
+   "rend_ref": -0.064827,
+   "exceso": -0.161486,
+   "dias": 26
   },
   {
    "fecha": "2026-11-15",
@@ -3820,12 +3821,12 @@
    "alerta_tesis": "Los titulares sobre agentes de IA como nuevos 'gatekeepers' de búsqueda de viajes tocan el punto de vigilancia de la tesis (costo de adquisición de tráfico). Es un riesgo a monitorear, no un quiebre confirmado.",
    "score": 80.993098,
    "motivo": "Rotación (último análisis 2026-11-10)",
-   "precio_eval": 159.580002,
-   "precio_actual": 150.5,
-   "rend": -0.056899,
-   "rend_ref": -0.034627,
-   "exceso": -0.022272,
-   "dias": 19
+   "precio_eval": 159.137833,
+   "precio_actual": 155.470001,
+   "rend": -0.023048,
+   "rend_ref": -0.064827,
+   "exceso": 0.041779,
+   "dias": 26
   },
   {
    "fecha": "2026-11-22",
@@ -3843,11 +3844,11 @@
    "score": 66.136008,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 74.870003,
-   "precio_actual": 79.279999,
-   "rend": 0.058902,
-   "rend_ref": 0.05323,
-   "exceso": 0.005672,
-   "dias": 12
+   "precio_actual": 75.410004,
+   "rend": 0.007213,
+   "rend_ref": 0.020282,
+   "exceso": -0.013069,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3865,11 +3866,11 @@
    "score": 68.020501,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 348.290009,
-   "precio_actual": 387.48999,
-   "rend": 0.11255,
-   "rend_ref": 0.05323,
-   "exceso": 0.059319,
-   "dias": 12
+   "precio_actual": 448.529999,
+   "rend": 0.287806,
+   "rend_ref": 0.020282,
+   "exceso": 0.267524,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3887,11 +3888,11 @@
    "score": 71.001425,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 457.01001,
-   "precio_actual": 543.119995,
-   "rend": 0.18842,
-   "rend_ref": 0.05323,
-   "exceso": 0.13519,
-   "dias": 12
+   "precio_actual": 509.540009,
+   "rend": 0.114943,
+   "rend_ref": 0.020282,
+   "exceso": 0.094661,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3909,11 +3910,11 @@
    "score": 81.99553,
    "motivo": "Seguimiento: zona de compra la semana pasada",
    "precio_eval": 594.51001,
-   "precio_actual": 727.080017,
-   "rend": 0.22299,
-   "rend_ref": 0.05323,
-   "exceso": 0.16976,
-   "dias": 12
+   "precio_actual": 756.75,
+   "rend": 0.272897,
+   "rend_ref": 0.020282,
+   "exceso": 0.252615,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3931,11 +3932,11 @@
    "score": 59.976761,
    "motivo": "Seguimiento: zona de compra la semana pasada",
    "precio_eval": 180.619995,
-   "precio_actual": 180.229996,
-   "rend": -0.002159,
-   "rend_ref": 0.05323,
-   "exceso": -0.05539,
-   "dias": 12
+   "precio_actual": 164.550003,
+   "rend": -0.088971,
+   "rend_ref": 0.020282,
+   "exceso": -0.109253,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3953,11 +3954,11 @@
    "score": 63.726024,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 178.660004,
-   "precio_actual": 177.089996,
-   "rend": -0.008788,
-   "rend_ref": 0.05323,
-   "exceso": -0.062018,
-   "dias": 12
+   "precio_actual": 169.669998,
+   "rend": -0.050319,
+   "rend_ref": 0.020282,
+   "exceso": -0.070601,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3975,11 +3976,11 @@
    "score": 62.46568,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 1266.219971,
-   "precio_actual": 1323.349976,
-   "rend": 0.045119,
-   "rend_ref": 0.05323,
-   "exceso": -0.008112,
-   "dias": 12
+   "precio_actual": 1313.109985,
+   "rend": 0.037031,
+   "rend_ref": 0.020282,
+   "exceso": 0.01675,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -3997,11 +3998,11 @@
    "score": 60.64329,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 134.020004,
-   "precio_actual": 152.710007,
-   "rend": 0.139457,
-   "rend_ref": 0.05323,
-   "exceso": 0.086226,
-   "dias": 12
+   "precio_actual": 143.75,
+   "rend": 0.072601,
+   "rend_ref": 0.020282,
+   "exceso": 0.052319,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4019,11 +4020,11 @@
    "score": 84.699758,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 79.239998,
-   "precio_actual": 102.459999,
-   "rend": 0.293034,
-   "rend_ref": 0.05323,
-   "exceso": 0.239803,
-   "dias": 12
+   "precio_actual": 85.589996,
+   "rend": 0.080136,
+   "rend_ref": 0.020282,
+   "exceso": 0.059854,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4041,11 +4042,11 @@
    "score": 74.063122,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 125.329689,
-   "precio_actual": 138.809998,
-   "rend": 0.107559,
-   "rend_ref": 0.05323,
-   "exceso": 0.054328,
-   "dias": 12
+   "precio_actual": 127.529999,
+   "rend": 0.017556,
+   "rend_ref": 0.020282,
+   "exceso": -0.002726,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4062,12 +4063,12 @@
    "alerta_tesis": null,
    "score": 73.049774,
    "motivo": "Rotación (último análisis 2026-11-15)",
-   "precio_eval": 318.709991,
-   "precio_actual": 358.410004,
-   "rend": 0.124565,
-   "rend_ref": 0.05323,
-   "exceso": 0.071334,
-   "dias": 12
+   "precio_eval": 317.72052,
+   "precio_actual": 330.970001,
+   "rend": 0.041702,
+   "rend_ref": 0.020282,
+   "exceso": 0.02142,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4085,11 +4086,11 @@
    "score": 72.978732,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 94.433067,
-   "precio_actual": 114.43,
-   "rend": 0.211758,
-   "rend_ref": 0.05323,
-   "exceso": 0.158527,
-   "dias": 12
+   "precio_actual": 108.160004,
+   "rend": 0.145362,
+   "rend_ref": 0.020282,
+   "exceso": 0.12508,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4106,12 +4107,12 @@
    "alerta_tesis": null,
    "score": 68.744939,
    "motivo": "Rotación (último análisis 2026-11-15)",
-   "precio_eval": 16.01,
-   "precio_actual": 16.49,
-   "rend": 0.029981,
-   "rend_ref": 0.05323,
-   "exceso": -0.023249,
-   "dias": 12
+   "precio_eval": 15.610484,
+   "precio_actual": 15.56,
+   "rend": -0.003234,
+   "rend_ref": 0.020282,
+   "exceso": -0.023516,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4129,11 +4130,11 @@
    "score": 61.502711,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 560.840027,
-   "precio_actual": 625.700012,
-   "rend": 0.115648,
-   "rend_ref": 0.05323,
-   "exceso": 0.062418,
-   "dias": 12
+   "precio_actual": 687.340027,
+   "rend": 0.225555,
+   "rend_ref": 0.020282,
+   "exceso": 0.205273,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4151,11 +4152,11 @@
    "score": 61.856418,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 8.92,
-   "precio_actual": 9.99,
-   "rend": 0.119955,
-   "rend_ref": 0.05323,
-   "exceso": 0.066725,
-   "dias": 12
+   "precio_actual": 9.12,
+   "rend": 0.022422,
+   "rend_ref": 0.020282,
+   "exceso": 0.00214,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4173,11 +4174,11 @@
    "score": 61.598939,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 71.054916,
-   "precio_actual": 75.040001,
-   "rend": 0.056085,
-   "rend_ref": 0.05323,
-   "exceso": 0.002854,
-   "dias": 12
+   "precio_actual": 77.120003,
+   "rend": 0.085358,
+   "rend_ref": 0.020282,
+   "exceso": 0.065076,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4195,11 +4196,11 @@
    "score": 67.339883,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 56.73,
-   "precio_actual": 57.98,
-   "rend": 0.022034,
-   "rend_ref": 0.05323,
-   "exceso": -0.031196,
-   "dias": 12
+   "precio_actual": 61.889999,
+   "rend": 0.090957,
+   "rend_ref": 0.020282,
+   "exceso": 0.070675,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4216,12 +4217,12 @@
    "alerta_tesis": null,
    "score": 80.993098,
    "motivo": "Rotación (último análisis 2026-11-15)",
-   "precio_eval": 144.910004,
-   "precio_actual": 150.5,
-   "rend": 0.038576,
-   "rend_ref": 0.05323,
-   "exceso": -0.014655,
-   "dias": 12
+   "precio_eval": 144.508484,
+   "precio_actual": 155.470001,
+   "rend": 0.075854,
+   "rend_ref": 0.020282,
+   "exceso": 0.055572,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4239,11 +4240,11 @@
    "score": 71.432105,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 37.82,
-   "precio_actual": 41.23,
-   "rend": 0.090164,
-   "rend_ref": 0.05323,
-   "exceso": 0.036934,
-   "dias": 12
+   "precio_actual": 40.669998,
+   "rend": 0.075357,
+   "rend_ref": 0.020282,
+   "exceso": 0.055075,
+   "dias": 19
   },
   {
    "fecha": "2026-11-22",
@@ -4261,11 +4262,11 @@
    "score": 60.789038,
    "motivo": "Rotación (último análisis 2026-11-10)",
    "precio_eval": 182.978027,
-   "precio_actual": 196.5,
-   "rend": 0.073899,
-   "rend_ref": 0.05323,
-   "exceso": 0.020669,
-   "dias": 12
+   "precio_actual": 182.149994,
+   "rend": -0.004525,
+   "rend_ref": 0.020282,
+   "exceso": -0.024807,
+   "dias": 19
   },
   {
    "fecha": "2026-11-29",
@@ -4283,11 +4284,11 @@
    "score": 58.312201,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 177.0,
-   "precio_actual": 174.919998,
-   "rend": -0.011751,
-   "rend_ref": -0.000627,
-   "exceso": -0.011124,
-   "dias": 5
+   "precio_actual": 166.229996,
+   "rend": -0.060847,
+   "rend_ref": -0.031891,
+   "exceso": -0.028957,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4305,11 +4306,11 @@
    "score": 58.143951,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 53.34,
-   "precio_actual": 53.77,
-   "rend": 0.008061,
-   "rend_ref": -0.000627,
-   "exceso": 0.008689,
-   "dias": 5
+   "precio_actual": 52.830002,
+   "rend": -0.009561,
+   "rend_ref": -0.031891,
+   "exceso": 0.022329,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4327,11 +4328,11 @@
    "score": 59.652109,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 61.119999,
-   "precio_actual": 64.879997,
-   "rend": 0.061518,
-   "rend_ref": -0.000627,
-   "exceso": 0.062145,
-   "dias": 5
+   "precio_actual": 59.900002,
+   "rend": -0.019961,
+   "rend_ref": -0.031891,
+   "exceso": 0.01193,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4349,11 +4350,11 @@
    "score": 58.147152,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 24.4,
-   "precio_actual": 23.52,
-   "rend": -0.036066,
-   "rend_ref": -0.000627,
-   "exceso": -0.035439,
-   "dias": 5
+   "precio_actual": 22.709999,
+   "rend": -0.069262,
+   "rend_ref": -0.031891,
+   "exceso": -0.037372,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4371,11 +4372,11 @@
    "score": 71.432105,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 41.07,
-   "precio_actual": 41.23,
-   "rend": 0.003896,
-   "rend_ref": -0.000627,
-   "exceso": 0.004523,
-   "dias": 5
+   "precio_actual": 40.669998,
+   "rend": -0.00974,
+   "rend_ref": -0.031891,
+   "exceso": 0.022151,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4393,11 +4394,11 @@
    "score": 58.18988,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 23.209999,
-   "precio_actual": 22.9,
-   "rend": -0.013356,
-   "rend_ref": -0.000627,
-   "exceso": -0.012729,
-   "dias": 5
+   "precio_actual": 22.530001,
+   "rend": -0.029298,
+   "rend_ref": -0.031891,
+   "exceso": 0.002593,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4415,11 +4416,11 @@
    "score": 59.929488,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 94.059998,
-   "precio_actual": 89.889999,
-   "rend": -0.044333,
-   "rend_ref": -0.000627,
-   "exceso": -0.043706,
-   "dias": 5
+   "precio_actual": 90.360001,
+   "rend": -0.039337,
+   "rend_ref": -0.031891,
+   "exceso": -0.007446,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4437,11 +4438,11 @@
    "score": 59.795932,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 85.830002,
-   "precio_actual": 87.419998,
-   "rend": 0.018525,
-   "rend_ref": -0.000627,
-   "exceso": 0.019152,
-   "dias": 5
+   "precio_actual": 81.839996,
+   "rend": -0.046487,
+   "rend_ref": -0.031891,
+   "exceso": -0.014597,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4459,11 +4460,11 @@
    "score": 84.699758,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 85.360001,
-   "precio_actual": 102.459999,
-   "rend": 0.200328,
-   "rend_ref": -0.000627,
-   "exceso": 0.200955,
-   "dias": 5
+   "precio_actual": 85.589996,
+   "rend": 0.002694,
+   "rend_ref": -0.031891,
+   "exceso": 0.034585,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4480,12 +4481,12 @@
    "alerta_tesis": "Petrobras anunció un plan de capex de US$122B a cinco años (70%+ en petróleo y gas) con potencial de US$10B adicionales en dividendos: aumenta la intensidad de capital, lo que debilita algo el perfil de retorno, aunque el dividendo extra es positivo.",
    "score": 68.744939,
    "motivo": "Rotación (último análisis 2026-11-22)",
-   "precio_eval": 16.84,
-   "precio_actual": 16.49,
-   "rend": -0.020784,
-   "rend_ref": -0.000627,
-   "exceso": -0.020157,
-   "dias": 5
+   "precio_eval": 16.419773,
+   "precio_actual": 15.56,
+   "rend": -0.052362,
+   "rend_ref": -0.031891,
+   "exceso": -0.020471,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4503,11 +4504,11 @@
    "score": 68.020501,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 399.209991,
-   "precio_actual": 387.48999,
-   "rend": -0.029358,
-   "rend_ref": -0.000627,
-   "exceso": -0.028731,
-   "dias": 5
+   "precio_actual": 448.529999,
+   "rend": 0.123544,
+   "rend_ref": -0.031891,
+   "exceso": 0.155435,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4525,11 +4526,11 @@
    "score": 58.690292,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 73.660004,
-   "precio_actual": 76.160004,
-   "rend": 0.03394,
-   "rend_ref": -0.000627,
-   "exceso": 0.034567,
-   "dias": 5
+   "precio_actual": 73.93,
+   "rend": 0.003665,
+   "rend_ref": -0.031891,
+   "exceso": 0.035556,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4547,11 +4548,11 @@
    "score": 81.99553,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 646.950012,
-   "precio_actual": 727.080017,
-   "rend": 0.123858,
-   "rend_ref": -0.000627,
-   "exceso": 0.124485,
-   "dias": 5
+   "precio_actual": 756.75,
+   "rend": 0.169719,
+   "rend_ref": -0.031891,
+   "exceso": 0.20161,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4568,12 +4569,12 @@
    "alerta_tesis": null,
    "score": 73.049774,
    "motivo": "Rotación (último análisis 2026-11-22)",
-   "precio_eval": 353.339996,
-   "precio_actual": 358.410004,
-   "rend": 0.014349,
-   "rend_ref": -0.000627,
-   "exceso": 0.014976,
-   "dias": 5
+   "precio_eval": 352.243042,
+   "precio_actual": 330.970001,
+   "rend": -0.060393,
+   "rend_ref": -0.031891,
+   "exceso": -0.028503,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4591,11 +4592,11 @@
    "score": 72.978732,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 106.870003,
-   "precio_actual": 114.43,
-   "rend": 0.07074,
-   "rend_ref": -0.000627,
-   "exceso": 0.071367,
-   "dias": 5
+   "precio_actual": 108.160004,
+   "rend": 0.012071,
+   "rend_ref": -0.031891,
+   "exceso": 0.043961,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4613,11 +4614,11 @@
    "score": 67.339883,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 60.93,
-   "precio_actual": 57.98,
-   "rend": -0.048416,
-   "rend_ref": -0.000627,
-   "exceso": -0.047789,
-   "dias": 5
+   "precio_actual": 61.889999,
+   "rend": 0.015756,
+   "rend_ref": -0.031891,
+   "exceso": 0.047646,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4635,11 +4636,11 @@
    "score": 71.001425,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 509.660004,
-   "precio_actual": 543.119995,
-   "rend": 0.065652,
-   "rend_ref": -0.000627,
-   "exceso": 0.066279,
-   "dias": 5
+   "precio_actual": 509.540009,
+   "rend": -0.000235,
+   "rend_ref": -0.031891,
+   "exceso": 0.031655,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4657,11 +4658,11 @@
    "score": 59.773026,
    "motivo": "Rotación (último análisis 2026-11-15)",
    "precio_eval": 312.339996,
-   "precio_actual": 317.179993,
-   "rend": 0.015496,
-   "rend_ref": -0.000627,
-   "exceso": 0.016123,
-   "dias": 5
+   "precio_actual": 350.799988,
+   "rend": 0.123135,
+   "rend_ref": -0.031891,
+   "exceso": 0.155026,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4678,12 +4679,12 @@
    "alerta_tesis": null,
    "score": 80.993098,
    "motivo": "Rotación (último análisis 2026-11-22)",
-   "precio_eval": 150.389999,
-   "precio_actual": 150.5,
-   "rend": 0.000731,
-   "rend_ref": -0.000627,
-   "exceso": 0.001358,
-   "dias": 5
+   "precio_eval": 149.973297,
+   "precio_actual": 155.470001,
+   "rend": 0.036651,
+   "rend_ref": -0.031891,
+   "exceso": 0.068542,
+   "dias": 12
   },
   {
    "fecha": "2026-11-29",
@@ -4701,11 +4702,11 @@
    "score": 74.063122,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 150.249863,
-   "precio_actual": 138.809998,
-   "rend": -0.076139,
-   "rend_ref": -0.000627,
-   "exceso": -0.075512,
-   "dias": 5
+   "precio_actual": 127.529999,
+   "rend": -0.151214,
+   "rend_ref": -0.031891,
+   "exceso": -0.119323,
+   "dias": 12
   },
   {
    "fecha": "2026-12-06",
@@ -4723,11 +4724,11 @@
    "score": 66.197886,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 79.279999,
-   "precio_actual": 79.279999,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 75.410004,
+   "rend": -0.048814,
+   "rend_ref": -0.031283,
+   "exceso": -0.017531,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4745,11 +4746,11 @@
    "score": 60.894559,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 190.619995,
-   "precio_actual": 190.619995,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 179.460007,
+   "rend": -0.058546,
+   "rend_ref": -0.031283,
+   "exceso": -0.027263,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4767,11 +4768,11 @@
    "score": 58.371028,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 156.410004,
-   "precio_actual": 156.410004,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 151.710007,
+   "rend": -0.030049,
+   "rend_ref": -0.031283,
+   "exceso": 0.001234,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4789,11 +4790,11 @@
    "score": 59.27242,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 450.0,
-   "precio_actual": 450.0,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 439.910004,
+   "rend": -0.022422,
+   "rend_ref": -0.031283,
+   "exceso": 0.008861,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4811,11 +4812,11 @@
    "score": 59.582516,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 9.99,
-   "precio_actual": 9.99,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 9.12,
+   "rend": -0.087087,
+   "rend_ref": -0.031283,
+   "exceso": -0.055804,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4833,11 +4834,11 @@
    "score": 61.725752,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 625.700012,
-   "precio_actual": 625.700012,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 687.340027,
+   "rend": 0.098514,
+   "rend_ref": -0.031283,
+   "exceso": 0.129797,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4855,11 +4856,11 @@
    "score": 84.11227,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 83.940002,
-   "precio_actual": 83.940002,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 91.519997,
+   "rend": 0.090303,
+   "rend_ref": -0.031283,
+   "exceso": 0.121586,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4877,11 +4878,11 @@
    "score": 82.539649,
    "motivo": "Rotación (último análisis 2026-11-29)",
    "precio_eval": 727.080017,
-   "precio_actual": 727.080017,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 756.75,
+   "rend": 0.040807,
+   "rend_ref": -0.031283,
+   "exceso": 0.07209,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4899,11 +4900,11 @@
    "score": 60.993449,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 180.229996,
-   "precio_actual": 180.229996,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 164.550003,
+   "rend": -0.087,
+   "rend_ref": -0.031283,
+   "exceso": -0.055717,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4921,11 +4922,11 @@
    "score": 60.132844,
    "motivo": "Seguimiento: zona de compra la semana pasada",
    "precio_eval": 23.52,
-   "precio_actual": 23.52,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 22.709999,
+   "rend": -0.034439,
+   "rend_ref": -0.031283,
+   "exceso": -0.003156,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4943,11 +4944,11 @@
    "score": 69.013717,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 315.640015,
-   "precio_actual": 315.640015,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 303.890015,
+   "rend": -0.037226,
+   "rend_ref": -0.031283,
+   "exceso": -0.005943,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4965,11 +4966,11 @@
    "score": 59.374685,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 82.980003,
-   "precio_actual": 82.980003,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 78.449997,
+   "rend": -0.054592,
+   "rend_ref": -0.031283,
+   "exceso": -0.023308,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -4987,11 +4988,11 @@
    "score": 59.219715,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 80.269997,
-   "precio_actual": 80.269997,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 79.059998,
+   "rend": -0.015074,
+   "rend_ref": -0.031283,
+   "exceso": 0.016209,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5008,12 +5009,12 @@
    "alerta_tesis": null,
    "score": 58.335465,
    "motivo": "Primera vez en el ciclo",
-   "precio_eval": 281.75,
-   "precio_actual": 281.75,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_eval": 281.529999,
+   "precio_actual": 264.799988,
+   "rend": -0.059425,
+   "rend_ref": -0.031283,
+   "exceso": -0.028142,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5031,11 +5032,11 @@
    "score": 58.164605,
    "motivo": "Primera vez en el ciclo",
    "precio_eval": 321.600006,
-   "precio_actual": 321.600006,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 309.869995,
+   "rend": -0.036474,
+   "rend_ref": -0.031283,
+   "exceso": -0.005191,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5053,11 +5054,11 @@
    "score": 69.136336,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 152.710007,
-   "precio_actual": 152.710007,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 143.75,
+   "rend": -0.058673,
+   "rend_ref": -0.031283,
+   "exceso": -0.02739,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5075,11 +5076,11 @@
    "score": 64.666673,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 1323.349976,
-   "precio_actual": 1323.349976,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 1313.109985,
+   "rend": -0.007738,
+   "rend_ref": -0.031283,
+   "exceso": 0.023545,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5097,11 +5098,11 @@
    "score": 61.110193,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 75.040001,
-   "precio_actual": 75.040001,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 77.120003,
+   "rend": 0.027719,
+   "rend_ref": -0.031283,
+   "exceso": 0.059002,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5119,11 +5120,11 @@
    "score": 60.846444,
    "motivo": "Rotación (último análisis 2026-11-22)",
    "precio_eval": 196.5,
-   "precio_actual": 196.5,
-   "rend": 0.0,
-   "rend_ref": 0.0,
-   "exceso": 0.0,
-   "dias": -2
+   "precio_actual": 182.149994,
+   "rend": -0.073028,
+   "rend_ref": -0.031283,
+   "exceso": -0.041745,
+   "dias": 5
   },
   {
    "fecha": "2026-12-06",
@@ -5140,8 +5141,448 @@
    "alerta_tesis": null,
    "score": 81.328992,
    "motivo": "Rotación (último análisis 2026-11-29)",
-   "precio_eval": 150.5,
-   "precio_actual": 150.5,
+   "precio_eval": 150.082993,
+   "precio_actual": 155.470001,
+   "rend": 0.035894,
+   "rend_ref": -0.031283,
+   "exceso": 0.067177,
+   "dias": 5
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "META",
+   "nombre": "Meta Platforms, Inc.",
+   "precio_reportado": 687.340027,
+   "puntaje_tecnico": 60,
+   "etiqueta": "Tendencia sana",
+   "tendencia": "Alcista",
+   "rsi": 62.528808,
+   "momento": "Esperar",
+   "comentario": "Tesis sólida (ROIC 22%, margen 38%) y tendencia alcista sana, pero con %B en 1,02 y +10% en una semana está sobreextendida a corto plazo. La duda de fondo sigue siendo el FCF frente al capex en IA. Mejor esperar un respiro que perseguir el rebote.",
+   "alerta_tesis": null,
+   "score": 61.725752,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 687.340027,
+   "precio_actual": 687.340027,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "APP",
+   "nombre": "AppLovin Corporation",
+   "precio_reportado": 448.529999,
+   "puntaje_tecnico": 40,
+   "etiqueta": "Neutral",
+   "tendencia": "Lateral / mixta",
+   "rsi": 66.942027,
+   "momento": "Esperar",
+   "comentario": "Calidad extraordinaria y múltiplo razonable, pero subió 16% en la semana, está en la banda alta de Bollinger y sigue -27% en el año con tendencia mixta. Hay además una acusación de un vendedor en corto ('scam storefronts') que el mercado ignoró por ahora; conviene seguirla.",
+   "alerta_tesis": "Un vendedor en corto cuestionó la calidad de sus clientes ('scam storefronts'); el mercado lo descartó esta semana, pero si surgiera evidencia podría debilitar la tesis. Por el título solo no se puede evaluar su sustento.",
+   "score": 65.764974,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 448.529999,
+   "precio_actual": 448.529999,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "PDD",
+   "nombre": "PDD Holdings Inc.",
+   "precio_reportado": 91.519997,
+   "puntaje_tecnico": 40,
+   "etiqueta": "Neutral",
+   "tendencia": "Lateral / mixta",
+   "rsi": 64.625839,
+   "momento": "Entrar de a poco",
+   "comentario": "Es la más barata del lote (P/E forward ~7, FCF yield 6,6%, caja neta) y el técnico mejora (+16% en un mes, sobre SMA50, MACD positivo). Pero faltan datos de gobernanza y hay riesgo regulatorio/arancelario sobre Temu, así que tamaño chico (≤2-3%) y escalonado.",
+   "alerta_tesis": null,
+   "score": 84.11227,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 91.519997,
+   "precio_actual": 91.519997,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "MO",
+   "nombre": "Altria Group, Inc.",
+   "precio_reportado": 75.410004,
+   "puntaje_tecnico": 30,
+   "etiqueta": "Tendencia sana",
+   "tendencia": "Alcista",
+   "rsi": 45.295619,
+   "momento": "Esperar",
+   "comentario": "Tendencia alcista y buena rentabilidad con múltiplos bajos, pero ya subió ~38% en el año, es defensiva y pesa poco para un perfil agresivo con foco en crecimiento. El RSI neutro no da urgencia; el riesgo es el declive estructural de volúmenes de cigarrillos.",
+   "alerta_tesis": null,
+   "score": 66.197886,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 75.410004,
+   "precio_actual": 75.410004,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "AVGO",
+   "nombre": "Broadcom Inc.",
+   "precio_reportado": 350.799988,
+   "puntaje_tecnico": -10,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 57.407803,
+   "momento": "Evitar",
+   "comentario": "Valuación 'cara' (~30x EV/EBITDA) combinada con tendencia bajista (bajo la SMA200). El rebote de +10% semanal no cambia el cuadro. Calidad excelente, pero no es buen momento de entrada.",
+   "alerta_tesis": null,
+   "score": 58.594301,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 350.799988,
+   "precio_actual": 350.799988,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "MU",
+   "nombre": "Micron Technology, Inc.",
+   "precio_reportado": 756.75,
+   "puntaje_tecnico": -20,
+   "etiqueta": "Neutral",
+   "tendencia": "Lateral / mixta",
+   "rsi": 51.646276,
+   "momento": "Esperar",
+   "comentario": "Márgenes ~75-80% y P/E aparentemente bajo son típicos de pico de ciclo; la caída de 3 meses (-18%) y el precio bajo la SMA50 piden cautela. Sin ganancias normalizadas no se puede saber si es barata. Hay reporte de resultados inminente.",
+   "alerta_tesis": "Titulares sobre HBM ('lead times lengthening') y la visión de pico de memoria de Bernstein se contraponen; hay reporte de Micron esta semana. Es un evento de riesgo, no un cambio confirmado de tesis.",
+   "score": 82.539649,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 756.75,
+   "precio_actual": 756.75,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "BKNG",
+   "nombre": "Booking Holdings Inc.",
+   "precio_reportado": 155.470001,
+   "puntaje_tecnico": -30,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 53.535462,
+   "momento": "Entrar de a poco",
+   "comentario": "Calidad excepcional (ROIC ~51%, FCF positivo todos los años) con valuación razonable, aunque en tendencia bajista (bajo la SMA200, -26% YTD). El precio está pegado a la SMA50 y el RSI es neutro, un punto aceptable para empezar escalonado. Vigilar que los márgenes no se compriman.",
+   "alerta_tesis": null,
+   "score": 81.328992,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 155.470001,
+   "precio_actual": 155.470001,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "MSFT",
+   "nombre": "Microsoft Corporation",
+   "precio_reportado": 439.910004,
+   "puntaje_tecnico": -40,
+   "etiqueta": "Neutral",
+   "tendencia": "Lateral / mixta",
+   "rsi": 31.879161,
+   "momento": "Entrar de a poco",
+   "comentario": "Buena calidad y valuación que ya no es exigente; está sobrevendida (RSI 32, %B 0,06) y -21% desde máximos. Tendencia aún mixta y la narrativa de burbuja IA pesa, además del FCF yield casi nulo (dato a verificar). Mejor escalonado.",
+   "alerta_tesis": null,
+   "score": 59.27242,
+   "motivo": "Seguimiento: zona de compra la semana pasada",
+   "precio_eval": 439.910004,
+   "precio_actual": 439.910004,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "TTE",
+   "nombre": "TotalEnergies SE",
+   "precio_reportado": 81.839996,
+   "puntaje_tecnico": -40,
+   "etiqueta": "Neutral",
+   "tendencia": "Lateral / mixta",
+   "rsi": 31.808834,
+   "momento": "Esperar",
+   "comentario": "Múltiplos muy bajos (P/E ~7, FCF yield 7,4%) pero depende del crudo; el petróleo cae con la expectativa de desescalada en Irán y el precio rompe la banda inferior (%B negativo). Hay que ver dónde se estabiliza el crudo y cuán cubierto queda el dividendo.",
+   "alerta_tesis": null,
+   "score": 61.204068,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 81.839996,
+   "precio_actual": 81.839996,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "NVO",
+   "nombre": "Novo Nordisk A/S",
+   "precio_reportado": 40.669998,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 50.592221,
+   "momento": "Esperar",
+   "comentario": "Calidad alta y múltiplo bajo (P/E ~10-12), pero tendencia bajista, -33% desde máximos y competencia fuerte de Lilly. Falta señal de que las ganancias dejaron de caer.",
+   "alerta_tesis": null,
+   "score": 71.244192,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 40.669998,
+   "precio_actual": 40.669998,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "STX",
+   "nombre": "Seagate Technology Holdings plc",
+   "precio_reportado": 509.540009,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 44.059112,
+   "momento": "Esperar",
+   "comentario": "Rentabilidad extrema y P/E forward ~8,8x, pero cayó 53% desde máximos y la tendencia es bajista. Titulares mixtos: moderación de alzas de precios del CFO (leve negativo) vs. sin acumulación de inventario (positivo). Riesgo de ganancias pico.",
+   "alerta_tesis": "El CFO dice que probablemente moderará el aumento de precios y que 'los mayores aumentos parecen terminados': puede apuntar a un techo de márgenes, lo que debilita algo la tesis de ganancias extraordinarias sostenidas.",
+   "score": 67.672852,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 509.540009,
+   "precio_actual": 509.540009,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "BHP",
+   "nombre": "BHP Group Limited",
+   "precio_reportado": 73.93,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 44.632175,
+   "momento": "Esperar",
+   "comentario": "Balance sólido y valuación razonable, pero depende de hierro/cobre y China, con tendencia bajista y -13% en 3 meses. Sin datos de ciclo histórico no se sabe si los márgenes actuales son normales o pico.",
+   "alerta_tesis": null,
+   "score": 66.09916,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 73.93,
+   "precio_actual": 73.93,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "NFLX",
+   "nombre": "Netflix, Inc.",
+   "precio_reportado": 61.889999,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 52.481598,
+   "momento": "Entrar de a poco",
+   "comentario": "Calidad alta (ROIC ~28%) y múltiplos razonables tras caer 43% desde máximos, aunque la tendencia sigue bajista (bajo SMA200) y no se entiende bien la causa de la caída. Buenas noticias (Mundial 2030/2034) pero con precio ya cerca de la banda alta. Entrada escalonada y chica.",
+   "alerta_tesis": null,
+   "score": 65.786817,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 61.889999,
+   "precio_actual": 61.889999,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "SCCO",
+   "nombre": "Southern Copper Corporation",
+   "precio_reportado": 143.75,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 38.524611,
+   "momento": "Esperar",
+   "comentario": "Rentabilidad extraordinaria y deuda nula, pero está en caída libre (-17% en un mes, -23% en 3 meses) con el cobre presionado y riesgo país en Perú/México. Sin señal de piso.",
+   "alerta_tesis": null,
+   "score": 69.136336,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 143.75,
+   "precio_actual": 143.75,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "WDC",
+   "nombre": "Western Digital Corporation",
+   "precio_reportado": 303.890015,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 47.608563,
+   "momento": "Esperar",
+   "comentario": "ROIC ~96% y múltiplos bajos, pero -59% desde máximos y tendencia bajista; el margen neto del 69% requiere verificación (posible efecto no recurrente). Titulares de 'no vemos acumulación de inventario' tranquilizan, pero sin confirmación técnica.",
+   "alerta_tesis": null,
+   "score": 69.013717,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 303.890015,
+   "precio_actual": 303.890015,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "ASML",
+   "nombre": "ASML Holding N.V.",
+   "precio_reportado": 1313.109985,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 42.871302,
+   "momento": "Esperar",
+   "comentario": "Monopolio de litografía EUV con ROIC ~40%, pero cayó -14% en un mes, bajo SMA50 y SMA200, y hay nuevas restricciones de EE.UU. a chips (MATCH Act). Los múltiplos P/B y EV/EBITDA son anomalías de datos, no los uses.",
+   "alerta_tesis": "Titulares sobre nuevos controles de exportación de EE.UU. ('MATCH Act', 'new US chip curbs') podrían afectar ventas a China; el impacto concreto no surge solo del título, pero es un riesgo regulatorio a seguir.",
+   "score": 64.666673,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 1313.109985,
+   "precio_actual": 1313.109985,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "IBKR",
+   "nombre": "Interactive Brokers Group, Inc.",
+   "precio_reportado": 77.120003,
+   "puntaje_tecnico": -50,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 48.4717,
+   "momento": "Esperar",
+   "comentario": "Buen negocio y rentabilidad, tendencia bajista suave y -15% en 3 meses; falta información de FCF y deuda para juzgar el margen de seguridad. Sensible a volúmenes y tasas.",
+   "alerta_tesis": null,
+   "score": 61.110193,
+   "motivo": "Rotación (último análisis 2026-12-06)",
+   "precio_eval": 77.120003,
+   "precio_actual": 77.120003,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "NVDA",
+   "nombre": "NVIDIA Corporation",
+   "precio_reportado": 127.529999,
+   "puntaje_tecnico": -70,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 32.644661,
+   "momento": "Entrar de a poco",
+   "comentario": "Calidad extraordinaria (ROIC 73%, margen 66%), P/E forward razonable y -47% desde máximos, pero el técnico es el peor del lote (RSI 33, -39% en 3 meses): el mercado vende la narrativa IA. Para largo plazo el precio mejora; tramos chicos y espaciados, sin apurar.",
+   "alerta_tesis": null,
+   "score": 80.04868,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 127.529999,
+   "precio_actual": 127.529999,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "TSM",
+   "nombre": "Taiwan Semiconductor Manufacturing Company Limited",
+   "precio_reportado": 330.970001,
+   "puntaje_tecnico": -70,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 39.556572,
+   "momento": "Esperar",
+   "comentario": "Calidad excepcional y valuación razonable, pero con cruce de la muerte, bajo ambas medias y riesgo geopolítico en Taiwán (tope 4-5%). Es candidata sólida, solo falta estabilización técnica.",
+   "alerta_tesis": "Nuevos cierres de 'loopholes' de EE.UU. sobre chips de IA para China podrían tocar la demanda; por el título solo no se sabe el impacto concreto sobre TSMC.",
+   "score": 72.562345,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 330.970001,
+   "precio_actual": 330.970001,
+   "rend": 0.0,
+   "rend_ref": 0.0,
+   "exceso": 0.0,
+   "dias": -2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "semanal",
+   "ticker": "SCHW",
+   "nombre": "The Charles Schwab Corporation",
+   "precio_reportado": 90.360001,
+   "puntaje_tecnico": -80,
+   "etiqueta": "Debilidad: no apurarse",
+   "tendencia": "Bajista",
+   "rsi": 43.379324,
+   "momento": "Esperar",
+   "comentario": "Buen negocio con múltiplos razonables pero el técnico es el más débil (-80): tendencia bajista, bajo ambas medias y -15% en 3 meses. Sensible al margen financiero y a tasas tras la Fed.",
+   "alerta_tesis": null,
+   "score": 58.176992,
+   "motivo": "Rotación (último análisis 2026-11-29)",
+   "precio_eval": 90.360001,
+   "precio_actual": 90.360001,
    "rend": 0.0,
    "rend_ref": 0.0,
    "exceso": 0.0,
@@ -5155,14 +5596,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     1110499.5,
     1192904.0,
     1091860.38,
     1110000.0,
-    1253000.0
+    1253000.0,
+    1165000.0
    ]
   },
   "005930.KS": {
@@ -5171,14 +5614,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     188700.0,
     206000.0,
     183100.0,
     179100.0,
-    188800.0
+    188800.0,
+    175900.0
    ]
   },
   "0883.HK": {
@@ -5187,14 +5632,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     23.48,
     22.84,
     21.7,
     21.42,
-    21.14
+    21.14,
+    21.04
    ]
   },
   "0941.HK": {
@@ -5203,14 +5650,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     81.1,
     80.4,
     80.05,
     77.75,
-    77.05
+    77.05,
+    77.15
    ]
   },
   "1398.HK": {
@@ -5219,14 +5668,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     7.95,
     7.92,
     7.89,
     7.62,
-    7.78
+    7.78,
+    7.52
    ]
   },
   "300750.SZ": {
@@ -5235,14 +5686,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     254.22,
     237.7,
     227.78,
     215.89,
-    205.02
+    205.02,
+    206.34
    ]
   },
   "3968.HK": {
@@ -5251,14 +5704,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     54.15,
     53.95,
     53.75,
     52.05,
-    51.4
+    51.4,
+    51.85
    ]
   },
   "600519.SS": {
@@ -5267,14 +5722,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     1453.0,
     1435.26,
     1485.75,
     1472.36,
-    1513.0
+    1513.0,
+    1542.0
    ]
   },
   "601628.SS": {
@@ -5283,14 +5740,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     35.51,
     34.95,
     35.44,
     35.9,
-    35.71
+    35.71,
+    35.5
    ]
   },
   "6857.T": {
@@ -5299,14 +5758,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     28015.0,
     30610.0,
     24255.0,
     26585.0,
-    27950.0
+    27950.0,
+    25500.0
    ]
   },
   "6861.T": {
@@ -5315,14 +5776,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     13950.0,
     14916.0,
     14025.0,
     14845.0,
-    15400.0
+    15400.0,
+    14700.0
    ]
   },
   "688825.SS": {
@@ -5331,14 +5794,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     40.41,
     39.98,
     35.16,
     36.93,
-    39.3
+    39.3,
+    39.77
    ]
   },
   "8035.T": {
@@ -5347,14 +5812,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     8263.0,
     9461.0,
     8309.0,
     8220.0,
-    8536.0
+    8536.0,
+    7692.0
    ]
   },
   "ABBN.SW": {
@@ -5363,14 +5830,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     66.98,
     69.96,
     65.34,
     65.74,
-    70.52
+    70.52,
+    68.24
    ]
   },
   "AMAT": {
@@ -5379,14 +5848,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     332.22,
     369.94,
     302.63,
     322.04,
-    321.6
+    321.6,
+    309.87
    ]
   },
   "APP": {
@@ -5395,14 +5866,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     391.22,
     409.1,
     348.29,
     399.21,
-    387.49
+    387.49,
+    448.53
    ]
   },
   "ASML": {
@@ -5411,14 +5884,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     1424.75,
     1495.16,
     1266.22,
     1325.82,
-    1323.35
+    1323.35,
+    1313.11
    ]
   },
   "AVGO": {
@@ -5427,14 +5902,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     293.69,
     347.01,
     304.41,
     312.34,
-    317.18
+    317.18,
+    350.8
    ]
   },
   "BBVA": {
@@ -5443,14 +5920,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     25.05,
     25.92,
     23.49,
     24.4,
-    23.52
+    23.52,
+    22.71
    ]
   },
   "BHARTIARTL.NS": {
@@ -5459,14 +5938,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     2107.2,
     2106.0,
     2161.7,
     2067.9,
-    2049.0
+    2049.0,
+    2024.0
    ]
   },
   "BHP": {
@@ -5475,14 +5956,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     79.89,
     79.49,
     67.18,
     73.66,
-    76.16
+    76.16,
+    73.93
    ]
   },
   "BKNG": {
@@ -5491,14 +5974,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
-    160.67,
-    159.58,
-    144.91,
-    150.39,
-    150.5
+    160.22,
+    159.14,
+    144.51,
+    149.97,
+    150.08,
+    155.47
    ]
   },
   "BMY": {
@@ -5507,14 +5992,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     62.14,
     63.43,
     58.8,
     61.12,
-    64.88
+    64.88,
+    59.9
    ]
   },
   "COF": {
@@ -5523,14 +6010,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     201.04,
     194.28,
     178.66,
     184.93,
-    177.09
+    177.09,
+    169.67
    ]
   },
   "CRM": {
@@ -5539,14 +6028,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     213.65,
     217.84,
     180.62,
     198.21,
-    180.23
+    180.23,
+    164.55
    ]
   },
   "DTE.DE": {
@@ -5555,14 +6046,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     25.91,
     26.6,
     26.34,
     27.32,
-    27.42
+    27.42,
+    26.96
    ]
   },
   "ENR.F": {
@@ -5571,14 +6064,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     116.76,
     131.92,
     115.04,
     119.58,
-    129.34
+    129.34,
+    122.6
    ]
   },
   "GILD": {
@@ -5587,14 +6082,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     166.89,
     168.08,
     166.43,
     177.0,
-    174.92
+    174.92,
+    166.23
    ]
   },
   "GOOG": {
@@ -5603,14 +6100,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
-    283.93,
-    292.52,
-    264.0,
-    272.44,
-    281.75
+    283.71,
+    292.29,
+    263.79,
+    272.23,
+    281.53,
+    264.8
    ]
   },
   "HSBC": {
@@ -5619,14 +6118,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     87.06,
     89.62,
     80.02,
     83.37,
-    82.98
+    82.98,
+    78.45
    ]
   },
   "IBKR": {
@@ -5635,14 +6136,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     75.68,
     81.63,
     71.05,
     78.08,
-    75.04
+    75.04,
+    77.12
    ]
   },
   "INVE-B.ST": {
@@ -5651,14 +6154,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     428.15,
     436.25,
     408.25,
     422.0,
-    418.05
+    418.05,
+    406.4
    ]
   },
   "ITX.MC": {
@@ -5667,14 +6172,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     59.04,
     59.64,
     57.78,
     58.64,
-    59.66
+    59.66,
+    58.64
    ]
   },
   "LRCX": {
@@ -5683,14 +6190,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     200.12,
     225.56,
     182.98,
     192.38,
-    196.5
+    196.5,
+    182.15
    ]
   },
   "MC.PA": {
@@ -5699,14 +6208,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     403.07,
     397.84,
     376.64,
     395.38,
-    396.65
+    396.65,
+    388.0
    ]
   },
   "META": {
@@ -5715,14 +6226,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     610.15,
     641.69,
     560.84,
     628.96,
-    625.7
+    625.7,
+    687.34
    ]
   },
   "MFG": {
@@ -5731,14 +6244,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     9.4,
     10.34,
     8.92,
     9.64,
-    9.99
+    9.99,
+    9.12
    ]
   },
   "MO": {
@@ -5747,14 +6262,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     76.12,
     78.64,
     74.87,
     76.89,
-    79.28
+    79.28,
+    75.41
    ]
   },
   "MSFT": {
@@ -5763,14 +6280,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     529.59,
     522.87,
     484.52,
     492.85,
-    450.0
+    450.0,
+    439.91
    ]
   },
   "MU": {
@@ -5779,14 +6298,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     690.0,
     778.31,
     594.51,
     646.95,
-    727.08
+    727.08,
+    756.75
    ]
   },
   "NEM": {
@@ -5795,14 +6316,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     120.59,
     112.84,
     94.43,
     106.87,
-    114.43
+    114.43,
+    108.16
    ]
   },
   "NFLX": {
@@ -5811,14 +6334,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     63.41,
     62.15,
     56.73,
     60.93,
-    57.98
+    57.98,
+    61.89
    ]
   },
   "NVDA": {
@@ -5827,14 +6352,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     186.34,
     162.59,
     125.33,
     150.25,
-    138.81
+    138.81,
+    127.53
    ]
   },
   "NVO": {
@@ -5843,14 +6370,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     40.31,
     41.63,
     37.82,
     41.07,
-    41.23
+    41.23,
+    40.67
    ]
   },
   "NVS": {
@@ -5859,14 +6388,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     162.55,
     160.5,
     150.47,
     154.08,
-    156.41
+    156.41,
+    151.71
    ]
   },
   "PBR": {
@@ -5875,14 +6406,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
-    18.53,
-    18.34,
-    16.01,
-    16.84,
-    16.49
+    18.07,
+    17.88,
+    15.61,
+    16.42,
+    16.08,
+    15.56
    ]
   },
   "PDD": {
@@ -5891,14 +6424,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     83.03,
     78.97,
     83.68,
     88.43,
-    83.94
+    83.94,
+    91.52
    ]
   },
   "PM": {
@@ -5907,14 +6442,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     197.88,
     198.96,
     184.09,
     187.8,
-    190.62
+    190.62,
+    179.46
    ]
   },
   "RIO": {
@@ -5923,14 +6460,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     83.73,
     82.95,
     72.73,
     76.47,
-    80.27
+    80.27,
+    79.06
    ]
   },
   "RMS.PA": {
@@ -5939,14 +6478,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     1362.5,
     1341.5,
     1225.5,
     1283.5,
-    1301.0
+    1301.0,
+    1230.0
    ]
   },
   "RR.L": {
@@ -5955,14 +6496,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     1261.2,
     1350.6,
     1272.6,
     1310.0,
-    1406.2
+    1406.2,
+    1424.6
    ]
   },
   "SAF.PA": {
@@ -5971,14 +6514,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     295.5,
     306.6,
     292.7,
     305.1,
-    310.0
+    310.0,
+    325.4
    ]
   },
   "SCCO": {
@@ -5987,14 +6532,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     167.27,
     164.08,
     134.02,
     146.99,
-    152.71
+    152.71,
+    143.75
    ]
   },
   "SCHW": {
@@ -6003,14 +6550,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     91.17,
     92.98,
     90.16,
     94.06,
-    89.89
+    89.89,
+    90.36
    ]
   },
   "SNDK": {
@@ -6019,14 +6568,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     104.38,
     110.63,
     79.24,
     85.36,
-    102.46
+    102.46,
+    85.59
    ]
   },
   "SNY": {
@@ -6035,14 +6586,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     47.04,
     48.37,
     46.52,
     53.34,
-    53.77
+    53.77,
+    52.83
    ]
   },
   "STX": {
@@ -6051,14 +6604,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     460.99,
     528.29,
     457.01,
     509.66,
-    543.12
+    543.12,
+    509.54
    ]
   },
   "SU.PA": {
@@ -6067,14 +6622,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     228.65,
     243.45,
     226.55,
     220.2,
-    231.3
+    231.3,
+    226.0
    ]
   },
   "T": {
@@ -6083,14 +6640,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     21.63,
     22.18,
     22.31,
     23.21,
-    22.9
+    22.9,
+    22.53
    ]
   },
   "TCEHY": {
@@ -6099,14 +6658,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     53.66,
     49.74,
     42.5,
     45.29,
-    42.8
+    42.8,
+    44.77
    ]
   },
   "TSM": {
@@ -6115,14 +6676,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
-    375.44,
-    398.73,
-    318.71,
-    353.34,
-    358.41
+    374.27,
+    397.49,
+    317.72,
+    352.24,
+    357.3,
+    330.97
    ]
   },
   "TTE": {
@@ -6131,14 +6694,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     87.82,
     90.74,
     85.2,
     85.83,
-    87.42
+    87.42,
+    81.84
    ]
   },
   "UCG.MI": {
@@ -6147,14 +6712,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     73.85,
     80.47,
     75.28,
     77.0,
-    77.81
+    77.81,
+    77.69
    ]
   },
   "VOO": {
@@ -6163,14 +6730,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     675.99,
     693.38,
     635.54,
     669.79,
-    669.37
+    669.37,
+    648.43
    ]
   },
   "WDC": {
@@ -6179,14 +6748,16 @@
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "close": [
     263.64,
     295.49,
     260.97,
     291.95,
-    315.64
+    315.64,
+    303.89
    ]
   }
  }

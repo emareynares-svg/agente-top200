@@ -7,8 +7,8 @@
    "zona_compra": false
   },
   "MO": {
-   "veces": 3,
-   "ultima": "2026-12-06",
+   "veces": 4,
+   "ultima": "2026-12-13",
    "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
@@ -19,9 +19,9 @@
    "zona_compra": false
   },
   "META": {
-   "veces": 3,
-   "ultima": "2026-12-06",
-   "etiqueta": "Neutral",
+   "veces": 4,
+   "ultima": "2026-12-13",
+   "etiqueta": "Tendencia sana",
    "zona_compra": false
   },
   "CRM": {
@@ -31,9 +31,9 @@
    "zona_compra": false
   },
   "APP": {
-   "veces": 4,
-   "ultima": "2026-11-29",
-   "etiqueta": "Debilidad: no apurarse",
+   "veces": 5,
+   "ultima": "2026-12-13",
+   "etiqueta": "Neutral",
    "zona_compra": false
   },
   "PBR": {
@@ -49,32 +49,32 @@
    "zona_compra": false
   },
   "NVDA": {
-   "veces": 4,
-   "ultima": "2026-11-29",
+   "veces": 5,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "TSM": {
-   "veces": 4,
-   "ultima": "2026-11-29",
-   "etiqueta": "Neutral",
+   "veces": 5,
+   "ultima": "2026-12-13",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "NVO": {
-   "veces": 4,
-   "ultima": "2026-11-29",
+   "veces": 5,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "MU": {
-   "veces": 5,
-   "ultima": "2026-12-06",
+   "veces": 6,
+   "ultima": "2026-12-13",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
   "STX": {
-   "veces": 4,
-   "ultima": "2026-11-29",
+   "veces": 5,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -85,32 +85,32 @@
    "zona_compra": false
   },
   "ASML": {
-   "veces": 3,
-   "ultima": "2026-12-06",
+   "veces": 4,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "IBKR": {
-   "veces": 3,
-   "ultima": "2026-12-06",
+   "veces": 4,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "SCCO": {
-   "veces": 3,
-   "ultima": "2026-12-06",
+   "veces": 4,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "BKNG": {
-   "veces": 5,
-   "ultima": "2026-12-06",
+   "veces": 6,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "NFLX": {
-   "veces": 3,
-   "ultima": "2026-11-29",
+   "veces": 4,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -133,8 +133,8 @@
    "zona_compra": false
   },
   "TTE": {
-   "veces": 2,
-   "ultima": "2026-11-29",
+   "veces": 3,
+   "ultima": "2026-12-13",
    "etiqueta": "Neutral",
    "zona_compra": false
   },
@@ -151,20 +151,20 @@
    "zona_compra": false
   },
   "BHP": {
-   "veces": 2,
-   "ultima": "2026-11-29",
-   "etiqueta": "Neutral",
+   "veces": 3,
+   "ultima": "2026-12-13",
+   "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "SCHW": {
-   "veces": 2,
-   "ultima": "2026-11-29",
+   "veces": 3,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
   "AVGO": {
-   "veces": 2,
-   "ultima": "2026-11-29",
+   "veces": 3,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -187,20 +187,20 @@
    "zona_compra": false
   },
   "MSFT": {
-   "veces": 1,
-   "ultima": "2026-12-06",
-   "etiqueta": "Zona de compra (retroceso en tendencia alcista)",
-   "zona_compra": true
+   "veces": 2,
+   "ultima": "2026-12-13",
+   "etiqueta": "Neutral",
+   "zona_compra": false
   },
   "PDD": {
-   "veces": 1,
-   "ultima": "2026-12-06",
-   "etiqueta": "Debilidad: no apurarse",
+   "veces": 2,
+   "ultima": "2026-12-13",
+   "etiqueta": "Neutral",
    "zona_compra": false
   },
   "WDC": {
-   "veces": 1,
-   "ultima": "2026-12-06",
+   "veces": 2,
+   "ultima": "2026-12-13",
    "etiqueta": "Debilidad: no apurarse",
    "zona_compra": false
   },
@@ -353,6 +353,31 @@
     "IBKR",
     "LRCX",
     "BKNG"
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "tickers": [
+    "META",
+    "APP",
+    "PDD",
+    "MO",
+    "AVGO",
+    "MU",
+    "BKNG",
+    "MSFT",
+    "TTE",
+    "NVO",
+    "STX",
+    "BHP",
+    "NFLX",
+    "SCCO",
+    "WDC",
+    "ASML",
+    "IBKR",
+    "NVDA",
+    "TSM",
+    "SCHW"
    ]
   }
  ]
